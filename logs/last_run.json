@@ -1,32 +1,21 @@
 {
-  "changed_files": [
-    "58353855836307-how-to-use-trash-to-restore-deleted-content.md",
-    "58092679349907-how-to-use-the-25live-app.md",
-    "57946980891027-optisigns-meeting-viewer-for-zoom.md",
-    "57730354923923-billing-purchase-orders-invoices-and-tax-exemption.md",
-    "55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
-    "55719322614803-inbound-webhook-datasources-in-designer.md",
-    "55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
-    "53952018650515-how-to-display-databricks-dashboards-on-optisigns.md",
-    "33940834613139-what-do-i-get-with-an-optisigns-free-plan.md",
-    "37966066335891-getting-started-with-an-optisigns-free-trial.md"
-  ],
-  "duration_seconds": 119.53,
+  "changed_files": [],
+  "duration_seconds": 2.08,
   "scrape": {
     "added": 0,
-    "skipped": 41,
-    "updated": 10
+    "skipped": 51,
+    "updated": 0
   },
-  "started_at": "2026-12-28T09:14:10+00:00",
+  "started_at": "2026-12-28T09:18:24+00:00",
   "status": "ok",
   "store_name": "fileSearchStores/optibotsupportdocs-d819qk22wtdu",
   "upload": {
     "active_documents": 51,
-    "chunks": 85,
-    "deleted_old_versions": 10,
+    "chunks": 0,
+    "deleted_old_versions": 0,
     "duplicates_removed": 0,
     "failed": 0,
-    "files": 10,
+    "files": 0,
     "stale_removed": 0
   }
 }
