@@ -1,0 +1,282 @@
+{
+  "44890229616403-using-an-enterprise-network-802-1x-with-optisigns": {
+    "file": "articles/44890229616403-using-an-enterprise-network-802-1x-with-optisigns.md",
+    "hash": "0377710749bda64569cdc71e5250241a6e0377a3d1b90282221f9add652c32e3",
+    "id": 44890229616403,
+    "updated_at": "2026-11-25T17:03:53Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/44890229616403-Using-an-Enterprise-Network-802-1x-with-OptiSigns"
+  },
+  "45619214182803-how-to-set-up-an-outlook-calendar-app-with-shared-permissions": {
+    "file": "articles/45619214182803-how-to-set-up-an-outlook-calendar-app-with-shared-permissions.md",
+    "hash": "c4a79db184a937f0b07bc16af04ac50e781d3cd00b1d247626a48d4913d49023",
+    "id": 45619214182803,
+    "updated_at": "2026-11-25T17:47:35Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/45619214182803-How-to-Set-Up-an-Outlook-Calendar-App-with-Shared-Permissions"
+  },
+  "48241081473043-operational-schedule-troubleshooting": {
+    "file": "articles/48241081473043-operational-schedule-troubleshooting.md",
+    "hash": "596a4b5b0479b313ce01dd11afad5e6b43cdb25695f0f85be0b03d7af21114a1",
+    "id": 48241081473043,
+    "updated_at": "2026-11-25T17:47:41Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/48241081473043-Operational-Schedule-Troubleshooting"
+  },
+  "48626115821459-how-to-use-the-youtube-dashboard-app": {
+    "file": "articles/48626115821459-how-to-use-the-youtube-dashboard-app.md",
+    "hash": "653270d487670103469ae85a3016c83f40cfd982f197e51ace5e35f884b192d0",
+    "id": 48626115821459,
+    "updated_at": "2026-11-25T17:03:44Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/48626115821459-How-to-Use-the-YouTube-Dashboard-App"
+  },
+  "48656950622227-how-to-use-the-google-search-console-app": {
+    "file": "articles/48656950622227-how-to-use-the-google-search-console-app.md",
+    "hash": "9122e51fc48fe4ab333f98ad869dcbf27ebb39243ac7207568361e2fa1567bf3",
+    "id": 48656950622227,
+    "updated_at": "2026-11-25T17:03:43Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/48656950622227-How-to-Use-the-Google-Search-Console-App"
+  },
+  "48751096814995-how-to-use-the-google-ads-dashboard-app": {
+    "file": "articles/48751096814995-how-to-use-the-google-ads-dashboard-app.md",
+    "hash": "1add05a890f124342730a409fe1c4d4a02d5caf4c087b559fa2be2d2cab56bb1",
+    "id": 48751096814995,
+    "updated_at": "2026-11-25T17:03:41Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/48751096814995-How-to-Use-the-Google-Ads-Dashboard-App"
+  },
+  "49039295567891-chromeos-pwa-instructions": {
+    "file": "articles/49039295567891-chromeos-pwa-instructions.md",
+    "hash": "5425f4c19f3db268550a329b870e4586659b0985225163cc440d03065cddad3c",
+    "id": 49039295567891,
+    "updated_at": "2026-11-25T17:47:44Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/49039295567891-ChromeOS-PWA-Instructions"
+  },
+  "51343184586643-connect-cisco-webex-rooms-to-optisigns-digital-signage": {
+    "file": "articles/51343184586643-connect-cisco-webex-rooms-to-optisigns-digital-signage.md",
+    "hash": "5f43dcc380e6b53d4b4a3c9af61c1f5eb9b9000959a3f9809cd385d9f48247ec",
+    "id": 51343184586643,
+    "updated_at": "2026-11-25T17:03:37Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage"
+  },
+  "52069065128723-connect-zoom-rooms-to-optisigns-digital-signage": {
+    "file": "articles/52069065128723-connect-zoom-rooms-to-optisigns-digital-signage.md",
+    "hash": "371ec6e76a800a8d970a14502b9b378c94afcf7445b10be37720f6daafa9d877",
+    "id": 52069065128723,
+    "updated_at": "2026-11-25T17:03:35Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage"
+  },
+  "52113036672403-room-integrations-turn-your-meeting-rooms-into-digital-signage": {
+    "file": "articles/52113036672403-room-integrations-turn-your-meeting-rooms-into-digital-signage.md",
+    "hash": "20abbdba16fa859f6ec00f369c7b2b6ea3d2bda65b569742404ce3591b5695db",
+    "id": 52113036672403,
+    "updated_at": "2026-11-25T17:03:33Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/52113036672403-Room-Integrations-Turn-Your-Meeting-Rooms-into-Digital-Signage"
+  },
+  "52350277262483-connect-microsoft-teams-rooms-to-optisigns-digital-signage": {
+    "file": "articles/52350277262483-connect-microsoft-teams-rooms-to-optisigns-digital-signage.md",
+    "hash": "838aa1f12dd49b5f1a416c51708f8144f616e020e0bb3f8f74f0b48714a2b3b9",
+    "id": 52350277262483,
+    "updated_at": "2026-11-25T17:03:31Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage"
+  },
+  "52412502456083-connect-google-meet-hardware-to-optisigns-digital-signage": {
+    "file": "articles/52412502456083-connect-google-meet-hardware-to-optisigns-digital-signage.md",
+    "hash": "0c133c3e372f7c2783e07cbee68ca7856860416edc5d3363a3a4d563ca5019c2",
+    "id": 52412502456083,
+    "updated_at": "2026-11-25T17:03:29Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage"
+  },
+  "52523606879251-optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app": {
+    "file": "articles/52523606879251-optisigns-digital-signage-app-for-zoom-adding-using-and-removing-the-app.md",
+    "hash": "73ee28bc4478f8e43eaad568ce2c0b0f8db538fbf107866514bfc5dec7ee945e",
+    "id": 52523606879251,
+    "updated_at": "2026-11-25T17:03:27Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/52523606879251-OptiSigns-Digital-Signage-App-for-Zoom-Adding-Using-and-Removing-the-App"
+  },
+  "53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns": {
+    "file": "articles/53028011485715-how-to-display-a-snowflake-dashboard-with-optisigns.md",
+    "hash": "4e6a8f30b4b068c9a8122af230f66d13099d4652e8d08e8eb74ffb31fb013db0",
+    "id": 53028011485715,
+    "updated_at": "2026-11-25T17:03:23Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53028011485715-How-to-Display-a-Snowflake-Dashboard-with-OptiSigns"
+  },
+  "53095698149011-using-the-japan-earthquake-app": {
+    "file": "articles/53095698149011-using-the-japan-earthquake-app.md",
+    "hash": "debb7f0c8b15add31b9eac485929dbabd04086436ba2ce0f39ce792c20bbcc8e",
+    "id": 53095698149011,
+    "updated_at": "2026-11-25T17:12:31Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53095698149011-Using-the-Japan-Earthquake-App"
+  },
+  "53216900345875-what-access-does-optisigns-have-to-my-account-and-devices": {
+    "file": "articles/53216900345875-what-access-does-optisigns-have-to-my-account-and-devices.md",
+    "hash": "b78d624790d1c199ae7ade0489f4a043d4e5378278256eb0bd3b955d90d6e015",
+    "id": 53216900345875,
+    "updated_at": "2026-11-25T17:17:42Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53216900345875-What-Access-Does-OptiSigns-Have-to-My-Account-and-Devices"
+  },
+  "53293393593491-refer-earn-optisigns-referral-program": {
+    "file": "articles/53293393593491-refer-earn-optisigns-referral-program.md",
+    "hash": "60f1180e1b2e24a422eb3140596d62acaa565654c7a8ca36800f569e43c7a7b5",
+    "id": 53293393593491,
+    "updated_at": "2026-11-25T17:16:45Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53293393593491-Refer-Earn-OptiSigns-Referral-Program"
+  },
+  "53497007807251-device-management-and-mass-provisioning": {
+    "file": "articles/53497007807251-device-management-and-mass-provisioning.md",
+    "hash": "352e128af9f11baf5ec18f67d7a6af84aafd680009f0d7cfdb4e0f0ef7767a05",
+    "id": 53497007807251,
+    "updated_at": "2026-11-25T17:47:47Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning"
+  },
+  "53952018650515-how-to-display-databricks-dashboards-on-optisigns": {
+    "file": "articles/53952018650515-how-to-display-databricks-dashboards-on-optisigns.md",
+    "hash": "0733d8ca8cdee454243ad708a594c252fc4512528d352bdcf0a919f1ebe41955",
+    "id": 53952018650515,
+    "updated_at": "2026-11-25T17:12:45Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/53952018650515-How-to-Display-Databricks-Dashboards-on-OptiSigns"
+  },
+  "54095075680275-optidev-add-on-free-trial-and-pricing": {
+    "file": "articles/54095075680275-optidev-add-on-free-trial-and-pricing.md",
+    "hash": "cbdbb6219a86268f62bf68cfa0c71d670c9b65fee2d62d67847cd0c027a399a3",
+    "id": 54095075680275,
+    "updated_at": "2026-12-15T17:56:15Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/54095075680275-OptiDev-Add-on-Free-Trial-and-Pricing"
+  },
+  "55416185869331-broadcast-send-scheduled-snapshots-of-your-dashboards": {
+    "file": "articles/55416185869331-broadcast-send-scheduled-snapshots-of-your-dashboards.md",
+    "hash": "472614a493584688547d94eeb451e9e5f9d224d58ff33e8da7c1234766ec7857",
+    "id": 55416185869331,
+    "updated_at": "2026-11-25T17:03:09Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55416185869331-Broadcast-Send-Scheduled-Snapshots-of-Your-Dashboards"
+  },
+  "55416186918163-how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast": {
+    "file": "articles/55416186918163-how-to-get-a-microsoft-teams-webhook-url-for-optisigns-broadcast.md",
+    "hash": "293d94629f87c4fa4034b4d10caacf33cc2535d3f92fa3e2836bccc21fbe279d",
+    "id": 55416186918163,
+    "updated_at": "2026-11-25T17:10:49Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast"
+  },
+  "55447693635731-how-to-display-grafana-dashboards-on-optisigns": {
+    "file": "articles/55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
+    "hash": "7931a4de46ed09d008c3653c520560aa5d9b7f6b71febed9248c7fb1e6dd40fd",
+    "id": 55447693635731,
+    "updated_at": "2026-11-25T17:12:48Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
+  },
+  "55450681344915-connect-sharepoint-news-to-optisigns-digital-signage": {
+    "file": "articles/55450681344915-connect-sharepoint-news-to-optisigns-digital-signage.md",
+    "hash": "efba8dd9134866ae0101f7d56460340d03e771eb7c37794fdf107c391693993e",
+    "id": 55450681344915,
+    "updated_at": "2026-11-25T17:10:32Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55450681344915-Connect-SharePoint-News-to-OptiSigns-Digital-Signage"
+  },
+  "55640830295187-using-the-japan-transit-app": {
+    "file": "articles/55640830295187-using-the-japan-transit-app.md",
+    "hash": "299a3b9d9af9e92e437daa0f527e5e380e8a240305938efe64fab441c9fd941c",
+    "id": 55640830295187,
+    "updated_at": "2026-11-25T17:12:36Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55640830295187-Using-the-Japan-Transit-App"
+  },
+  "55669121864979-using-the-flight-schedule-app": {
+    "file": "articles/55669121864979-using-the-flight-schedule-app.md",
+    "hash": "2646fe1926ccce4dae458a7cb0cc9d0572d04d5d7e16e96f80b075b5cdf641db",
+    "id": 55669121864979,
+    "updated_at": "2026-11-25T17:12:27Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55669121864979-Using-the-Flight-Schedule-App"
+  },
+  "55709616003219-using-the-x-social-app-add-on": {
+    "file": "articles/55709616003219-using-the-x-social-app-add-on.md",
+    "hash": "4a07adf3aca49aa040db477ca200cc93bb175f610778a3517c97de23d7c24e37",
+    "id": 55709616003219,
+    "updated_at": "2026-11-25T17:14:54Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55709616003219-Using-the-X-Social-App-Add-On"
+  },
+  "55719322614803-inbound-webhook-datasources-in-designer": {
+    "file": "articles/55719322614803-inbound-webhook-datasources-in-designer.md",
+    "hash": "27da7962d3e4c8ae00c7865879321c5e87b0e7169de691deaa4ba7e48e7e0c3d",
+    "id": 55719322614803,
+    "updated_at": "2026-11-25T17:02:55Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55719322614803-Inbound-Webhook-DataSources-in-Designer"
+  },
+  "55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns": {
+    "file": "articles/55895814798739-how-to-display-salesforce-dashboards-and-reports-on-optisigns.md",
+    "hash": "cecdf754cb6407c0ddaeb1a77ccbf18ede8e0487dbbe374584bf2faefb9de8f6",
+    "id": 55895814798739,
+    "updated_at": "2026-11-25T17:02:53Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55895814798739-How-to-Display-Salesforce-Dashboards-and-Reports-on-OptiSigns"
+  },
+  "55906396437523-how-to-use-the-weather-radar-app": {
+    "file": "articles/55906396437523-how-to-use-the-weather-radar-app.md",
+    "hash": "30f7854636a12e80b4d89d5870db2b9e09d7deb21fabcb04b2b282820b00d3a9",
+    "id": 55906396437523,
+    "updated_at": "2026-11-25T17:15:38Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/55906396437523-How-to-Use-the-Weather-Radar-App"
+  },
+  "56493703696659-how-to-display-datadog-dashboards-on-optisigns": {
+    "file": "articles/56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
+    "hash": "41665a35116789aee82452f266fd59734b740d50e8e5d55809db19e2b7bcd76e",
+    "id": 56493703696659,
+    "updated_at": "2026-12-01T04:08:56Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
+  },
+  "56498363329683-how-to-use-the-air-quality-index-app": {
+    "file": "articles/56498363329683-how-to-use-the-air-quality-index-app.md",
+    "hash": "31ac326ed4d3ca43ba160c37c0e64040d23470d7b31f0d0ad4403858b118a9bf",
+    "id": 56498363329683,
+    "updated_at": "2026-11-25T17:15:29Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56498363329683-How-to-Use-the-Air-Quality-Index-App"
+  },
+  "56498391179667-how-to-use-the-eventbrite-events-app": {
+    "file": "articles/56498391179667-how-to-use-the-eventbrite-events-app.md",
+    "hash": "ce0e3f017a7bddb6991ecd50e4502413f4a9de29e794e6df192cd5a7ae27406c",
+    "id": 56498391179667,
+    "updated_at": "2026-11-25T17:02:45Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56498391179667-How-to-Use-the-Eventbrite-Events-App"
+  },
+  "56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector": {
+    "file": "articles/56987330525587-connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector.md",
+    "hash": "52b727b9bbed3cc9adf353fe92c3a6103658954882de96722c2efbd7599acba4",
+    "id": 56987330525587,
+    "updated_at": "2026-12-15T17:56:17Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/56987330525587-Connect-ChatGPT-Claude-and-Grok-to-OptiSigns-Digital-Signage-with-AI-Connector"
+  },
+  "57645638683411-the-new-designer-complete-feature-guide": {
+    "file": "articles/57645638683411-the-new-designer-complete-feature-guide.md",
+    "hash": "d50c85aa8c77d4f534815f92af022019a85bf17d516d56c20ef95081169e67fd",
+    "id": 57645638683411,
+    "updated_at": "2026-11-25T17:20:22Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57645638683411-The-New-Designer-Complete-Feature-Guide"
+  },
+  "57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector": {
+    "file": "articles/57688527779219-ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector.md",
+    "hash": "ad121bb8b6556ea8beb77fb57fe220134e90b6c0b3184c6a5a9f421f136588d8",
+    "id": 57688527779219,
+    "updated_at": "2026-12-15T17:46:47Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57688527779219-AI-Tools-in-OptiSigns-OptiBot-AI-Designer-OptiDev-and-the-AI-Connector"
+  },
+  "57730354923923-billing-purchase-orders-invoices-and-tax-exemption": {
+    "file": "articles/57730354923923-billing-purchase-orders-invoices-and-tax-exemption.md",
+    "hash": "0be9d18aac133f20cfe4199d5c0be5dd779ae2d803abf5b2ae83d40528d12886",
+    "id": 57730354923923,
+    "updated_at": "2026-11-25T17:16:41Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57730354923923-Billing-Purchase-Orders-Invoices-and-Tax-Exemption"
+  },
+  "57946980891027-optisigns-meeting-viewer-for-zoom": {
+    "file": "articles/57946980891027-optisigns-meeting-viewer-for-zoom.md",
+    "hash": "00033fb1eb32fc8586ebab42b9463fbf0fc32ed20929f0c90f78693ff84ff9d3",
+    "id": 57946980891027,
+    "updated_at": "2026-11-30T17:51:01Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/57946980891027-OptiSigns-Meeting-Viewer-for-Zoom"
+  },
+  "58092679349907-how-to-use-the-25live-app": {
+    "file": "articles/58092679349907-how-to-use-the-25live-app.md",
+    "hash": "b9f1a642329087dcc20460fbf41b84da973a17392ff1b5ac39174e7f3ba131fa",
+    "id": 58092679349907,
+    "updated_at": "2026-12-09T18:21:27Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App"
+  },
+  "58353855836307-how-to-use-trash-to-restore-deleted-content": {
+    "file": "articles/58353855836307-how-to-use-trash-to-restore-deleted-content.md",
+    "hash": "70a920159e68187635456fec74e811a17f00cdd5fa599ca9a2e21b0f2e365113",
+    "id": 58353855836307,
+    "updated_at": "2026-12-11T18:06:45Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+  }
+}
