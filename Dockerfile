@@ -1,24 +1,22 @@
-# Use a lightweight python image
 FROM python:3.11-slim
 
-# Install system dependencies if any are needed
-RUN apt-get update && apt-get install -y --no-install-recommends \
-    build-essential \
-    && rm -rf /var/lib/apt/lists/*
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1
 
-# Set working directory
 WORKDIR /app
 
-# Copy dependency files
-COPY pyproject.toml README.md ./
-# Install uv tool to manage dependencies fast
+# Install uv for fast, lockfile-based dependency installs.
 RUN pip install --no-cache-dir uv
 
-# Copy project source code
-COPY . .
+# Copy dependency metadata + source, then install the package.
+COPY pyproject.toml uv.lock README.md ./
+COPY src ./src
+COPY main.py ./
+RUN uv pip install --system --no-cache .
 
-# Install environment dependencies via uv
-RUN uv pip install --system -e . || uv pip install --system -r requirements.txt || pip install .
+# Seed local state so the container can compute the scraper delta.
+COPY articles ./articles
+COPY manifest.json ./
 
-# Make sure main.py runs and exits
-CMD ["python", "src/optisign/main.py"]
+# Runs once and exits 0: docker run -e API_KEY=... main.py
+CMD ["python", "main.py"]

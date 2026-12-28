@@ -1,0 +1,56 @@
+name: Daily OptiBot Sync
+
+on:
+  schedule:
+    # 06:00 UTC every day
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: optibot-daily-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install uv
+        run: pip install uv
+
+      - name: Install dependencies
+        run: uv sync --frozen --no-dev
+
+      - name: Run scraper and delta upload
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_STORE_NAME: ${{ secrets.GEMINI_STORE_NAME }}
+        run: uv run python main.py
+
+      - name: Commit updated articles, manifest and last-run log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add articles manifest.json logs/last_run.json
+          if git diff --cached --quiet; then
+            echo "No state changes to commit."
+          else
+            git commit -m "chore: daily sync $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Upload last-run artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: last-run-log
+          path: logs/last_run.json
