@@ -6,12 +6,12 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/58353855836307-How-
 
 ### In this article, we'll show how to find, restore and permanently delete content in Trash.
 
-* [What You'll Need and How Trash Works](#WhatYoullNeed)
-* [Move Content to Trash](#MoveContentToTrash)
-* [Find and Restore Items](#FindAndRestoreItems)
-* [Delete Items Forever](#DeleteItemsForever)
-* [Who Can See Trash](#WhoCanSeeTrash)
-* [Troubleshooting](#Troubleshooting)
+- [What You'll Need and How Trash Works](#what-youll-need)
+- [Move Content to Trash](#move-content-to-trash)
+- [Find and Restore Items](#find-and-restore-items)
+- [Delete Items Forever](#delete-items-forever)
+- [Who Can See Trash](#who-can-see-trash)
+- [Troubleshooting](#troubleshooting)
 
 Content you delete in OptiSigns goes to Trash first, so you can bring it back for 30 days if you change your mind.
 
@@ -19,7 +19,7 @@ Content you delete in OptiSigns goes to Trash first, so you can bring it back fo
 
 ## What You'll Need
 
-* An OptiSigns account. Trash is included on every plan, including the Free Plan.
+- An OptiSigns account. Trash is included on every plan, including the Free Plan.
 
 ---
 
@@ -31,8 +31,8 @@ Items stay in Trash for **30 days** and are then deleted permanently. You can re
 
 While an item is in Trash, your screens stop showing it:
 
-* **Content assigned directly to a screen** - The screen shows its default content instead.
-* **Content inside a playlist, schedule or split screen** - The item is skipped and everything else keeps playing. When you restore it, it goes back into the same place.
+- **Content assigned directly to a screen** - The screen shows its default content instead.
+- **Content inside a playlist, schedule or split screen** - The item is skipped and everything else keeps playing. When you restore it, it goes back into the same place.
 
 |  |
 | --- |
@@ -47,6 +47,8 @@ Click the **⋮** menu on the item you want to remove, then click **Move to Tras
 
 Click **Move to Trash** in the confirmation window.
 
+![Move Asset to Trash confirmation with a Don't show me this again checkbox and the Move to Trash button highlighted](https://support.optisigns.com/hc/article_attachments/58353879427347)
+
 To move a folder to Trash, also tick **I understand this moves the folder and everything inside it to Trash**. Everything inside the folder moves to Trash with it.
 
 To move several items at once, tick the checkbox on each one, then click **Move to Trash** in the bar that appears at the bottom of the page.
@@ -56,17 +58,25 @@ To move several items at once, tick the checkbox on each one, then click **Move 
 | **TIP** |
 | If you tick **Don't show me this again** in the confirmation window, items go to Trash without asking. To get the confirmation back, open **Personal Profile** and turn on **Confirm before moving items to Trash**. This setting only applies to the browser you change it in. |
 
+![Personal Profile Confirmations card with the Confirm before moving items to Trash toggle highlighted](https://support.optisigns.com/hc/article_attachments/58353856013075)
+
 ---
 
 ## Find and Restore Items
 
 Open the page the item was deleted from: **Files/Assets**, **Engage**, **Playlists** or **Schedules**. Then click **Trash** in the sidebar, just below **Favorites**. The Trash icon shows as full when it has items in it.
 
+![Files/Assets sidebar with the Trash item highlighted below Favorites](https://support.optisigns.com/hc/article_attachments/58353884521491)
+
 Trash lists each item with its **Name**, who it was **Deleted by**, when it was **Deleted**, and its **Original location**. You can switch between list and grid view, and open a deleted folder to see what is inside it.
+
+![Trash list showing deleted items with Name, Deleted by, Deleted and Original location columns](https://support.optisigns.com/hc/article_attachments/58353866638995)
 
 To restore an item, tick its checkbox and click **Restore** in the bar at the bottom of the page. You can also use the **⋮** menu on the item. It goes back to its original folder. If that folder no longer exists, it is restored to the top level (Root) instead. If a restored folder has the same name as a folder that already exists, **(restored)** is added to its name.
 
 To put an item somewhere else, tick it and click **Move…**, then pick a folder.
+
+![Trash with one item selected and the Restore button highlighted in the bar with Move… and Delete forever](https://support.optisigns.com/hc/article_attachments/58353884686355)
 
 |  |
 | --- |
@@ -81,6 +91,8 @@ To delete an item permanently, tick it in Trash and click **Delete forever**. To
 
 Both actions ask you to confirm, because they cannot be undone.
 
+![Empty trash confirmation saying it permanently deletes all items in Trash, with the Empty trash button highlighted](https://support.optisigns.com/hc/article_attachments/58353856287507)
+
 |  |
 | --- |
 | **IMPORTANT** |
@@ -92,8 +104,8 @@ Both actions ask you to confirm, because they cannot be undone.
 
 Every user can open Trash, but what you see depends on your role:
 
-* **Owner and Super Admin** - See every item in Trash and can restore, move or delete any of them.
-* **All other roles** - See only items you deleted yourself. **Empty trash** only deletes your own items.
+- **Owner and Super Admin** - See every item in Trash and can restore, move or delete any of them.
+- **All other roles** - See only items you deleted yourself. **Empty trash** only deletes your own items.
 
 ---
 
@@ -122,11 +134,3 @@ Files in Trash still use storage. Open Trash and click **Delete forever** on the
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Trash.
 
 ---
-
-## Related Articles
-
-* [How to Upload & Manage Your Files/ Assets](https://support.optisigns.com/hc/en-us/articles/360016247974?ref=related)
-* [How Can I Remove/Delete Uploaded Files or Assets?](https://support.optisigns.com/hc/en-us/articles/360025661053?ref=related)
-* [Multi-select assets in Files/Assets view](https://support.optisigns.com/hc/en-us/articles/1500006056101?ref=related)
-* [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
-* [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)

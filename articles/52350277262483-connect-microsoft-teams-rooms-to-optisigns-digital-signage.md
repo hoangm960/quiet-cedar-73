@@ -25,10 +25,10 @@ This guide covers the **two ways to connect a Teams Room to OptiSigns**, so you 
 
 ## What you'll need
 
-* **An OptiSigns account** on a plan that includes device management (MDM / room integrations), with the **Owner** or **Super Admin** role. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate signage on.
-* **Microsoft Teams Rooms Pro.** Digital signage is a **Teams Rooms Pro** capability — rooms on Teams Rooms **Basic** can't display signage.
-* At least one **Teams Room that's online and signed in**.
-* **For the Service Principal method only:** a Microsoft **Entra (Azure AD) Global Administrator** who can register an app and grant admin consent.
+- **An OptiSigns account** on a plan that includes device management (MDM / room integrations), with the **Owner** or **Super Admin** role. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate signage on.
+- **Microsoft Teams Rooms Pro.** Digital signage is a **Teams Rooms Pro** capability — rooms on Teams Rooms **Basic** can't display signage.
+- At least one **Teams Room that's online and signed in**.
+- **For the Service Principal method only:** a Microsoft **Entra (Azure AD) Global Administrator** who can register an app and grant admin consent.
 
 ---
 
@@ -44,6 +44,8 @@ When a meeting starts — or someone wakes the room — the display returns to t
 
 In OptiSigns, open **Devices** in the top navigation, then in the left sidebar under **Room Integrations**, click **Teams Rooms**. If you haven't connected yet, you'll see the two methods side by side.
 
+![OptiSigns Teams Rooms — the two ways to connect: Signage URL (recommended) and Service Principal](https://support.optisigns.com/hc/article_attachments/54863307377299)
+
 Pick your method below.
 
 ---
@@ -58,11 +60,15 @@ On the **Signage URL** card, click **Mint URLs** (shown above).
 
 In the **New Signage URL** dialog, give the URL a **Name** (for example, your room or location — `Atlanta Lobby`). The optional **Target label** is just a note to help you remember where you'll paste it; it doesn't control anything. Click **Next**.
 
+![The New Signage URL dialog — name the URL, then click Next](https://support.optisigns.com/hc/article_attachments/54863298194195)
+
 ### Step 2 — Assign content
 
 Clicking **Next** creates the URL and opens the **Signage URLs** tab (the page now shows **Connected · Signage URLs only**). On the new row, click **+ Assign content**.
 
 In the **Assign content** dialog, choose a **Content Type** — **Asset**, **Playlist**, or **Schedule** — then pick the specific item to play. Click **Save**.
+
+![The Assign content dialog — pick a Content Type, choose the item, then Save](https://support.optisigns.com/hc/article_attachments/54863350797331)
 
 OptiSigns copies the new signage URL to your clipboard and shows the paste instructions. (You can reopen them any time with **Show me how to paste** on the Signage URLs tab.)
 
@@ -74,6 +80,8 @@ In the **Paste your Signage URL in Teams Rooms portal** dialog, click **Open Tea
 2. Click **Add source** and give it a clear name (matching your room or group).
 3. Choose **Custom URL**, paste the OptiSigns URL, then **Review → Finish**.
 4. Select the new source → **Assign to devices** → pick your Teams Room(s) → **Apply**.
+
+![The paste-instructions dialog — copy the URL, then click Open Teams Admin Portal](https://support.optisigns.com/hc/article_attachments/54863314048403)
 
 Within about 30 seconds the room fetches the URL and your content appears during idle. Start a test meeting — content should clear instantly when the meeting connects.
 
@@ -91,9 +99,11 @@ This connects a **read-only** Microsoft Entra app so OptiSigns can discover and 
 
 Sign in to the [Microsoft Entra admin center](https://entra.microsoft.com) as a **Global Administrator** and go to **Identity → Applications → App registrations → + New registration**.
 
-* **Name** — anything you like; pick something a future admin will recognise, for example `OptiSigns Teams Rooms`.
-* **Supported account types** — **Single tenant**. Your rooms live in your own tenant.
-* **Redirect URI** — **leave it blank.** This app authenticates service-to-service, so there's no browser redirect.
+![Register an application — name the app, choose Single tenant, leave Redirect URI blank, then Register](https://support.optisigns.com/hc/article_attachments/54863314201107)
+
+- **Name** — anything you like; pick something a future admin will recognise, for example `OptiSigns Teams Rooms`.
+- **Supported account types** — **Single tenant**. Your rooms live in your own tenant.
+- **Redirect URI** — **leave it blank.** This app authenticates service-to-service, so there's no browser redirect.
 
 Click **Register**.
 
@@ -101,8 +111,10 @@ Click **Register**.
 
 You land on the app's **Overview** page. Copy these two values — you'll paste them into OptiSigns at the end:
 
-* **Application (client) ID**
-* **Directory (tenant) ID**
+![The app Overview page with Application (client) ID and Directory (tenant) ID highlighted](https://support.optisigns.com/hc/article_attachments/54863351234835)
+
+- **Application (client) ID**
+- **Directory (tenant) ID**
 
 Ignore the **Object ID**. OptiSigns doesn't use it, and it's easy to grab by mistake because it sits between the two you do need.
 
@@ -110,7 +122,11 @@ Ignore the **Object ID**. OptiSigns doesn't use it, and it's easy to grab by mis
 
 In the app's left menu, open **API permissions → + Add a permission**. In the panel that opens, choose **Microsoft Graph**.
 
+![The Request API permissions panel with Microsoft Graph selected](https://support.optisigns.com/hc/article_attachments/54863351394707)
+
 ### Step 4 — Application permissions, then TeamworkDevice.Read.All
+
+![Choosing Application permissions, then searching for and ticking TeamworkDevice.Read.All](https://support.optisigns.com/hc/article_attachments/54863299150099)
 
 1. When Microsoft asks **"What type of permissions does your application require?"**, choose **Application permissions** — **not** Delegated permissions. Delegated means "act as the signed-in user", and there is no signed-in user here: OptiSigns reads your inventory as a background service. Choosing Delegated is the most common mistake, and it fails silently later.
 2. In the search box, type **`TeamworkDevice.Read.All`**.
@@ -122,6 +138,8 @@ In the app's left menu, open **API permissions → + Add a permission**. In the 
 ### Step 5 — Adding a permission is not the same as granting it
 
 Your permission is now listed, but look at the **Status** column:
+
+![The permission list showing TeamworkDevice.Read.All with the status Not granted](https://support.optisigns.com/hc/article_attachments/54863338686867)
 
 **⚠ Not granted for <your tenant>.**
 
@@ -135,6 +153,8 @@ Click **✓ Grant admin consent for <your tenant>** and confirm.
 
 Give it a moment, then check the **Status** column again. This is what correct looks like:
 
+![The permission list showing Granted for the tenant, with green check marks](https://support.optisigns.com/hc/article_attachments/54863338849811)
+
 A green banner reading **"Successfully granted admin consent for the requested permissions"**, and `TeamworkDevice.Read.All` showing **Granted for <your tenant>**.
 
 Don't move on until you see it. Consent takes about a minute to propagate.
@@ -142,6 +162,8 @@ Don't move on until you see it. Consent takes about a minute to propagate.
 ### Step 7 — Create a client secret
 
 Open **Certificates & secrets → Client secrets → + New client secret**. Give it a description and an expiry, then **Add**.
+
+![The client secret row, with the Value column highlighted next to the Secret ID](https://support.optisigns.com/hc/article_attachments/54863322414227)
 
 Copy the **Value** — the long string in the *Value* column. **Not** the *Secret ID* beside it. The two sit side by side and look equally cryptic, and pasting the Secret ID is the second most common mistake here.
 
@@ -151,12 +173,14 @@ Copy the **Value** — the long string in the *Value* column. **Not** the *Secre
 
 Back on the OptiSigns **Teams Rooms** page, on the **Service Principal** card, click **Add Service Principal**.
 
+![The Add Microsoft Service Principal dialog filled in, showing Connection successful](https://support.optisigns.com/hc/article_attachments/54863315258387)
+
 Fill in four fields:
 
-* **Name** — any label you'll recognise (for example, `Contoso Teams SP`)
-* **Application (client) ID** — from Step 2
-* **Directory (tenant) ID** — from Step 2
-* **Client Secret** — the **Value** from Step 7
+- **Name** — any label you'll recognise (for example, `Contoso Teams SP`)
+- **Application (client) ID** — from Step 2
+- **Directory (tenant) ID** — from Step 2
+- **Client Secret** — the **Value** from Step 7
 
 Click **Test Connection**. OptiSigns validates the credentials against Microsoft Graph and shows **Connection successful** — then **Save** lights up. Click **Save**.
 
@@ -207,18 +231,3 @@ Step 3 isn't optional: a connection that has failed is parked in an errored stat
 **The Teams Rooms portal says the URL is invalid.** The URL may have been truncated on copy. Return to the OptiSigns **Signage URLs** tab, click **Copy** on that URL again, and re-paste.
 
 ---
-
-## Need help?
-
-* Email: [support@optisigns.com](mailto:support@optisigns.com)
-* More guides: [support.optisigns.com](https://support.optisigns.com)
-* Related: [Connect Zoom Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage) · [Connect Cisco Webex Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
-
----
-
-## Related Articles
-
-* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](https://support.optisigns.com/hc/en-us/articles/52113036672403?ref=related)
-* [How to Use OptiSigns with Microsoft Teams Rooms](https://support.optisigns.com/hc/en-us/articles/36911639377683?ref=related)
-* [Connect Google Meet Hardware to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52412502456083?ref=related)
-* [Connect Zoom Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52069065128723?ref=related)

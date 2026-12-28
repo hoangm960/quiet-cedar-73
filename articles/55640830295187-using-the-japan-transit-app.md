@@ -6,14 +6,14 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/55640830295187-Usin
 
 ### In this article, we'll set up the Japan Transit app so live Toei train or bus departures display on your OptiSigns screens.
 
-* [What You'll Need](#WhatYoullNeed)
-* [Which Stations and Stops Are Covered](#WhichStationsAndStopsAreCovered)
-* [How It Works](#HowItWorks)
-* [Create a Japan Transit App](#CreateAJapanTransitApp)
-* [Reading the Board](#ReadingTheBoard)
-* [Deploying a Japan Transit App](#DeployingAJapanTransitApp)
-* [Troubleshooting](#Troubleshooting)
-* [Data Source and Attribution](#DataSourceAndAttribution)
+- [What You'll Need](#what-youll-need)
+- [Which Stations and Stops Are Covered](#which-stations-and-stops-are-covered)
+- [How It Works](#how-it-works)
+- [Create a Japan Transit App](#create-a-japan-transit-app)
+- [Reading the Board](#reading-the-board)
+- [Deploying a Japan Transit App](#deploying-a-japan-transit-app)
+- [Troubleshooting](#troubleshooting)
+- [Data Source and Attribution](#data-source-and-attribution)
 
 If your venue is in Tokyo, a departure board in the lobby answers the question every visitor is already asking: when is the next one? The Japan Transit app pulls live Toei subway and Toei bus departures from the Public Transportation Open Data Center (ODPT) and puts them on your screens in Japanese, English, or both.
 
@@ -23,10 +23,10 @@ Here's how to set it up.
 
 ## What You'll Need
 
-* An OptiSigns account - [**Standard Plan or higher**](https://www.optisigns.com/pricing)
-* An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
-* A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
-* A venue near a **Toei** station or bus stop - see the coverage note below
+- An OptiSigns account - [**Standard Plan or higher**](https://www.optisigns.com/pricing)
+- An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported)
+- A screen, [set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide)
+- A venue near a **Toei** station or bus stop - see the coverage note below
 
 ---
 
@@ -34,8 +34,8 @@ Here's how to set it up.
 
 The app covers the **Toei** network operated by the Tokyo Metropolitan Bureau of Transportation:
 
-* **Subway Services**: Asakusa Line, Mita Line, Shinjuku Line, Oedo Line
-* **Bus Services:** All Toei-operated routes and stops
+- **Subway Services**: Asakusa Line, Mita Line, Shinjuku Line, Oedo Line
+- **Bus Services:** All Toei-operated routes and stops
 
 |  |
 | --- |
@@ -56,30 +56,38 @@ To set up a Japan Transit app, go to the **Files/Assets** tab, then click **Apps
 
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
-|  |  |
+| Files/Assets sidebar with the Apps button highlighted | Japanese portal sidebar with the Apps button highlighted |
 
 Search for `Japan`, then click **周辺交通情報 / Japan Transit**.
 
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
-|  |  |
+| App picker filtered to Japan, with the Japan Transit card highlighted | Japanese app picker with the Japan Transit card highlighted |
 
 Enter the details for your Transit app. The panel on the right previews the board as you work - before you pick a station it shows sample data, so you can see the layout immediately.
 
-* **Name** - This is the name of your asset. It is for internal OptiSigns use and will not display on your screens.
-* **Transit Type** - Choose whether this screen shows **Train** departures or **Bus** departures. One asset shows one or the other, never both. To show both, create two assets and put them in a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) or a playlist.
-* **Station** *(Train)* - The station whose departures you want to show. Every Toei line serving that station appears on the board.
-* **Bus Stop** *(Bus)* - The stop whose arrivals you want to show. Every Toei route serving that stop appears on the board.
-* **Language** - **Japanese**, **English**, or **Bilingual**. Bilingual shows Japanese first with English underneath, which is the usual choice for hotels and offices with international visitors.
+![Japan Transit settings in Train mode: Name, Transit Type, Station and Language](https://support.optisigns.com/hc/article_attachments/55640851939987)
+
+- **Name** - This is the name of your asset. It is for internal OptiSigns use and will not display on your screens.
+- **Transit Type** - Choose whether this screen shows **Train** departures or **Bus** departures. One asset shows one or the other, never both. To show both, create two assets and put them in a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App) or a playlist.
+- **Station** *(Train)* - The station whose departures you want to show. Every Toei line serving that station appears on the board.
+- **Bus Stop** *(Bus)* - The stop whose arrivals you want to show. Every Toei route serving that stop appears on the board.
+- **Language** - **Japanese**, **English**, or **Bilingual**. Bilingual shows Japanese first with English underneath, which is the usual choice for hotels and offices with international visitors.
 
 The station and bus stop lists are long, so both fields are searchable - start typing and the list filters as you go.
 
+![Station picker open, listing Toei stations in Japanese and English with a search box](https://support.optisigns.com/hc/article_attachments/55640852149523)
+
 Under **Display Options** you'll find two more settings:
 
-* **Theme** - **Light** or **Dark**. Dark reads better on a screen in a dim lobby or at night.
-* **Speed** - How long each page of departures stays on screen, from 3 to 30 seconds (**Fast** 6s, **Normal** 10s, **Slow** 20s). If all the departures fit on one page, the board doesn't page at all and this setting has no effect.
+![Display Options expanded, showing the Theme and Speed settings](https://support.optisigns.com/hc/article_attachments/55640852252179)
+
+- **Theme** - **Light** or **Dark**. Dark reads better on a screen in a dim lobby or at night.
+- **Speed** - How long each page of departures stays on screen, from 3 to 30 seconds (**Fast** 6s, **Normal** 10s, **Slow** 20s). If all the departures fit on one page, the board doesn't page at all and this setting has no effect.
 
 To show bus arrivals instead, set **Transit Type** to **Bus** and pick a **Bus Stop**:
+
+![Japan Transit settings in Bus mode, with the Bus Stop field in place of Station](https://support.optisigns.com/hc/article_attachments/55640859143059)
 
 When you're happy with the preview, click **Save**.
 
@@ -89,16 +97,18 @@ When you're happy with the preview, click **Save**.
 
 The train and bus boards use standard Japanese departure-board wording, with English alongside it in Bilingual mode. The two boards show different columns.
 
-* **Line / Service (路線・種別)** - The line, with its official Toei line color.
-* **Destination (行き先)** - Where the service terminates.
-* **Next Stop (次の停車駅)** - The next station it calls at. If the line ends, it will read 終点 / Terminus.
-* **Train Type (種別)** - Local, express, etc.
-* **Departure (発車時刻)** - Scheduled departure time, in a 24-hour format.
-* **Status (状況)** - Shows the train status, which will read one of the following:
-  + **On Time (定刻)** - Running on schedule.
-  + **Delayed (遅延 +X分)** - Running late, by the number of minutes shown.
-  + **Cancelled (運休)** - This service was scheduled, but is no longer running.
-  + **Schedule Only (時刻表のみ)** - The timetable entry, with no live running information available yet.
+![Train departure board showing line, destination, next stop, train type, time and status](https://support.optisigns.com/hc/article_attachments/55640859207315)
+
+- **Line / Service (路線・種別)** - The line, with its official Toei line color.
+- **Destination (行き先)** - Where the service terminates.
+- **Next Stop (次の停車駅)** - The next station it calls at. If the line ends, it will read 終点 / Terminus.
+- **Train Type (種別)** - Local, express, etc.
+- **Departure (発車時刻)** - Scheduled departure time, in a 24-hour format.
+- **Status (状況)** - Shows the train status, which will read one of the following:
+  - **On Time (定刻)** - Running on schedule.
+  - **Delayed (遅延 +X分)** - Running late, by the number of minutes shown.
+  - **Cancelled (運休)** - This service was scheduled, but is no longer running.
+  - **Schedule Only (時刻表のみ)** - The timetable entry, with no live running information available yet.
 
 |  |
 | --- |
@@ -107,11 +117,13 @@ The train and bus boards use standard Japanese departure-board wording, with Eng
 
 The bus board shows different columns:
 
-* **Route (系統)** - The Toei route number.
-* **Destination (行き先)** - Where the route terminates.
-* **Next Stop (次の停留所)** - The next stop it calls at.
-* **Boarding (のりば)** - Which stand the bus leaves from.
-* **Arrival (到着予定)** - Expected arrival time.
+![Bus arrival board showing route, destination, next stop, boarding stand and arrival time](https://support.optisigns.com/hc/article_attachments/55640859292051)
+
+- **Route (系統)** - The Toei route number.
+- **Destination (行き先)** - Where the route terminates.
+- **Next Stop (次の停留所)** - The next stop it calls at.
+- **Boarding (のりば)** - Which stand the bus leaves from.
+- **Arrival (到着予定)** - Expected arrival time.
 
 The bus board has no separate status column. The expected arrival time carries the status by its colour, and when a bus is running late the original scheduled time appears struck through just beneath it, so you can see both what was planned and what to expect. A row marked **翌日 / Tomorrow** is the first service of the next day, shown once the current day's timetable for that route has run out.
 
@@ -127,7 +139,7 @@ To get your new asset to a screen, go to the **Screens** tab, find the screen yo
 
 | English / 英語 | Japanese / 日本語 |
 | --- | --- |
-|  |  |
+| Select Asset dialog with a Japan Transit board previewed and Select highlighted | Japanese Select Asset dialog with a Japan Transit board and Select highlighted |
 
 Back on the Edit Screen dialog, click **Save**. Your transit board will now display on screen.
 
@@ -164,14 +176,3 @@ Adjust **Speed** under **Display Options** in the asset's settings.
 Departure information comes from the Public Transportation Open Data Center (ODPT). The board shows the required source and licence attribution on screen. The data is provided by the transport operators and ODPT, and is not guaranteed to be accurate or complete.
 
 ---
-
-## Related Articles
-
-* [Using the Japan Earthquake App](https://support.optisigns.com/hc/en-us/articles/53095698149011?ref=related)
-* [Using the Flight Schedule App](https://support.optisigns.com/hc/en-us/articles/55669121864979?ref=related)
-* [How to use Google Traffic App](https://support.optisigns.com/hc/en-us/articles/360047499893?ref=related)
-* [How to Use Weather Apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

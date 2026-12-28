@@ -12,10 +12,10 @@ This guide walks a Zoom Account Owner or Admin through the one-time setup at the
 
 ## What you'll need
 
-* A **Zoom account with the Owner or Admin role** (required to install and authorize the OptiSigns Marketplace app, or to create the Server-to-Server OAuth credentials).
-* Any Zoom plan that includes **Zoom Rooms licensing**.
-* An **OptiSigns account**. [Sign up for a free trial](https://app.optisigns.com) — you only pay for rooms you activate signage on.
-* At least one **Zoom Room** with a recent Zoom Rooms client. OptiSigns does not filter by vendor — any Zoom Room that Zoom returns from the inventory API will appear in your fleet (Neat, Poly, Logitech, DTEN, Yealink appliances, and Zoom Rooms for Windows / macOS).
+- A **Zoom account with the Owner or Admin role** (required to install and authorize the OptiSigns Marketplace app, or to create the Server-to-Server OAuth credentials).
+- Any Zoom plan that includes **Zoom Rooms licensing**.
+- An **OptiSigns account**. [Sign up for a free trial](https://app.optisigns.com) — you only pay for rooms you activate signage on.
+- At least one **Zoom Room** with a recent Zoom Rooms client. OptiSigns does not filter by vendor — any Zoom Room that Zoom returns from the inventory API will appear in your fleet (Neat, Poly, Logitech, DTEN, Yealink appliances, and Zoom Rooms for Windows / macOS).
 
 ---
 
@@ -37,11 +37,15 @@ Go to [app.optisigns.com](https://app.optisigns.com) and sign in (or create your
 
 In the left navigation under **Room Integrations**, click **Zoom Rooms**.
 
+![Connect Zoom Rooms in the left nav](https://support.optisigns.com/hc/article_attachments/52352814423187)
+
 ---
 
 ## Step 3 — Choose a connection method
 
 OptiSigns offers two ways to connect, side-by-side:
+
+![Empty Zoom Rooms page showing Server App and Marketplace App cards](https://support.optisigns.com/hc/article_attachments/52352797082387)
 
 | Method | Best for | What you do |
 | --- | --- | --- |
@@ -50,9 +54,9 @@ OptiSigns offers two ways to connect, side-by-side:
 
 Both methods request the same Zoom permissions:
 
-* **Read Zoom Rooms inventory** — to list your rooms
-* **Push signage URLs** — to assign content to a room
-* **Read room events** — to know when a room is idle vs. in a meeting
+- **Read Zoom Rooms inventory** — to list your rooms
+- **Push signage URLs** — to assign content to a room
+- **Read room events** — to know when a room is idle vs. in a meeting
 
 > Under the hood these map to Zoom's 2024 granular scope taxonomy (`zoom_rooms:read:list_rooms:admin`, `zoom_rooms:update:room_settings:admin`, `zoom_rooms:read:digital_signage_library_contents:admin`, etc.). The exact scope list is shown by Zoom on the install screen.
 
@@ -78,8 +82,10 @@ Both methods request the same Zoom permissions:
 
 Once connected, the status bar shows the account email and the room count. From here you can refresh the inventory or disconnect.
 
-* **Sync now** — re-fetch rooms from Zoom (rooms also sync automatically on a schedule).
-* **Disconnect** — see [Disconnecting OptiSigns](#disconnecting-optisigns).
+![Connected status bar showing Sync now and Disconnect](https://support.optisigns.com/hc/article_attachments/52352814631315)
+
+- **Sync now** — re-fetch rooms from Zoom (rooms also sync automatically on a schedule).
+- **Disconnect** — see [Disconnecting OptiSigns](#disconnecting-optisigns).
 
 Your Zoom Rooms now appear in the device table alongside any Android, ChromeOS, Linux, or Webex devices on your account.
 
@@ -91,6 +97,8 @@ By default rooms are listed but **not activated** — they don't consume an Opti
 
 1. Click any room in the table to open its detail drawer.
 2. Click **Activate Signage License**.
+
+![Room drawer with Activate Signage License button and Zoom Settings card](https://support.optisigns.com/hc/article_attachments/52353026119443)
 
 The drawer also shows the room's **Health**, recent **Commands**, **Device info** (Model, OS, Platform, Paired date), and the **Zoom Settings** card.
 
@@ -128,6 +136,8 @@ Changes apply within **~10 seconds** via Zoom's REST API.
 1. From the OptiSigns Zoom Rooms page, click **Disconnect** on the status bar.
 2. Confirm in the dialog:
 
+![Disconnect Zoom confirmation dialog](https://support.optisigns.com/hc/article_attachments/52352754968339)
+
 Disconnecting releases all OptiSigns screen licenses currently consumed by Zoom Rooms and stops syncing rooms from Zoom.
 
 > **Heads-up:** Disconnecting from OptiSigns does **NOT** remove any signage URL already pushed to your Zoom Rooms. To clear content from a room, push an empty signage URL before disconnecting, or remove it manually from the Zoom admin portal.
@@ -158,22 +168,8 @@ OptiSigns Zoom Rooms integration uses a screen license, same as any other device
 
 ---
 
-## Need help?
-
-* **Email:** support@optisigns.com
-* **More guides:** [support.optisigns.com](https://support.optisigns.com)
-
----
-
 ## Related documentation
 
 For full details on the Zoom permissions (scopes) OptiSigns uses, how to add or remove the app, and what happens to your data after removal, see [OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App](https://support.optisigns.com/hc/en-us/articles/52523606879251).
 
 ---
-
-## Related Articles
-
-* [OptiSigns Digital Signage App for Zoom — Adding, Using, and Removing the App](https://support.optisigns.com/hc/en-us/articles/52523606879251?ref=related)
-* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](https://support.optisigns.com/hc/en-us/articles/52113036672403?ref=related)
-* [Connect Cisco Webex Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/51343184586643?ref=related)
-* [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52350277262483?ref=related)

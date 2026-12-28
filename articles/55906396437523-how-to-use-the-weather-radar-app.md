@@ -6,11 +6,11 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/55906396437523-How-
 
 ### In this article, we'll set up the Weather Radar app so a live precipitation radar map plays on your OptiSigns screens.
 
-* [What You'll Need](#WhatYoullNeed)
-* [How It Works](#HowItWorks)
-* [Create a Weather Radar App](#CreateAWeatherRadarApp)
-* [Reading the Map](#ReadingTheMap)
-* [Troubleshooting](#Troubleshooting)
+- [What You'll Need](#what-youll-need)
+- [How It Works](#how-it-works)
+- [Create a Weather Radar App](#create-a-weather-radar-app)
+- [Reading the Map](#reading-the-map)
+- [Troubleshooting](#troubleshooting)
 
 With the Weather Radar app, your screens show a live precipitation radar map for any location in the United States, with an optional animated forecast of where the rain and storms are heading.
 
@@ -20,10 +20,10 @@ The map updates on its own. Once it is on a screen, there is nothing to refresh.
 
 ## What You'll Need
 
-* An OptiSigns account with Standard Plan or higher
-* A location in the **United States**
-* An OptiSigns-enabled device
-* A screen, set up and paired with OptiSigns
+- An OptiSigns account with Standard Plan or higher
+- A location in the **United States**
+- An OptiSigns-enabled device
+- A screen, set up and paired with OptiSigns
 
 |  |
 | --- |
@@ -44,17 +44,21 @@ When the forecast is switched on, the map plays the recent radar and then carrie
 
 Go to **Files/Assets**, click **Apps**, and search for **Weather Radar**. Click the **Weather Radar** tile.
 
+![Add App dialog searched for radar, showing a single Weather Radar tile highlighted with an arrow](https://support.optisigns.com/hc/article_attachments/55906459208083)
+
 The Weather Radar form opens, with a live preview on the right.
+
+![Weather Radar form with Name and Location filled in as Houston, TX, with an arrow pointing to the Location field](https://support.optisigns.com/hc/article_attachments/55906396705427)
 
 Fill in the form:
 
-* **Name** - What the asset is called in your Files/Assets list.
-* **Location** - The place the map centres on. Start typing a US city or address and pick it from the list.
-* **Layer** - Leave this on **Weather Radar**, the default, which shows rain, snow and storms colored by intensity. The other layers in the list are not available yet.
-* **Zoom** - How much of the area around your location is shown, from **1** (the widest view, and the default) to **4** (the closest).
-* **Play Forecast** - When on (the default), the map plays the last hour of observed radar and then the forecast. When off, the screen shows the latest radar picture instead of a loop, and it still updates as new pictures arrive.
-* **Playback Speed** - How fast the loop plays: **0.5x**, **1x** (the default) or **2x**. Only shown when **Play Forecast** is on.
-* **Forecast Time** - How far ahead the forecast runs: **20**, **40** or **60 min** (the default). Only shown when **Play Forecast** is on.
+- **Name** - What the asset is called in your Files/Assets list.
+- **Location** - The place the map centres on. Start typing a US city or address and pick it from the list.
+- **Layer** - Leave this on **Weather Radar**, the default, which shows rain, snow and storms colored by intensity. The other layers in the list are not available yet.
+- **Zoom** - How much of the area around your location is shown, from **1** (the widest view, and the default) to **4** (the closest).
+- **Play Forecast** - When on (the default), the map plays the last hour of observed radar and then the forecast. When off, the screen shows the latest radar picture instead of a loop, and it still updates as new pictures arrive.
+- **Playback Speed** - How fast the loop plays: **0.5x**, **1x** (the default) or **2x**. Only shown when **Play Forecast** is on.
+- **Forecast Time** - How far ahead the forecast runs: **20**, **40** or **60 min** (the default). Only shown when **Play Forecast** is on.
 
 The orientation menu at the top right of the form switches the preview between **Landscape (16:9)**, **Portrait (9:16)** and **Custom**, so you can check how the map will look on your screen.
 
@@ -64,11 +68,13 @@ Click **Save**, then assign the asset to a screen, playlist or schedule.
 
 ## Reading the Map
 
-* **Color Legend** - Along the bottom, from **Light** through **Moderate** and **Heavy** to **Intense**.
-* **Time Stamp** - The time of the picture currently shown. Forecast pictures are shaded differently from observed ones, and the timeline beneath it shows where the observed radar ends and the forecast begins.
-* **Lightning** - Inside the continental US, recent lightning strikes are marked on the map.
-* **City names** - Nearby towns and cities are labelled. When labels would overlap, the smaller places are hidden.
-* **Credits** - A small line along the bottom credits the radar and map data sources. It is required by the data providers and cannot be removed.
+![Radar preview map of the Houston area with the time stamp highlighted, above the timeline and colour legend](https://support.optisigns.com/hc/article_attachments/55906411574931)
+
+- **Color Legend** - Along the bottom, from **Light** through **Moderate** and **Heavy** to **Intense**.
+- **Time Stamp** - The time of the picture currently shown. Forecast pictures are shaded differently from observed ones, and the timeline beneath it shows where the observed radar ends and the forecast begins.
+- **Lightning** - Inside the continental US, recent lightning strikes are marked on the map.
+- **City names** - Nearby towns and cities are labelled. When labels would overlap, the smaller places are hidden.
+- **Credits** - A small line along the bottom credits the radar and map data sources. It is required by the data providers and cannot be removed.
 
 ---
 
@@ -107,14 +113,3 @@ Weather Radar covers the US only for now. For weather outside the US, use the [W
 The app uses the device's graphics hardware to animate smoothly. Older devices fall back to a simpler animation, which can look less fluid.
 
 ---
-
-## Related Articles
-
-* [How to Use Weather Apps in OptiSigns](https://support.optisigns.com/hc/en-us/articles/360017964153?ref=related)
-* [List of Supported Cities for Weather Wall City Themes](https://support.optisigns.com/hc/en-us/articles/29465595849235?ref=related)
-* [How to Use the Weather Alert App](https://support.optisigns.com/hc/en-us/articles/6757989639827?ref=related)
-* [How to Use Weather Apps Based on Device Location](https://support.optisigns.com/hc/en-us/articles/4408052029587?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

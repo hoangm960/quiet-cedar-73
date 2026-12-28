@@ -6,16 +6,16 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/55416185869331-Broa
 
 ### In this article, we'll set up a Broadcast that captures a snapshot of your dashboards on a schedule and delivers it by email, to Microsoft Teams, to a webhook, or as a PDF.
 
-* [What You'll Need](#WhatYoullNeed)
-* [How It Works](#HowItWorks)
-* [Where to Find Broadcast](#WhereToFindBroadcast)
-* [Create a Broadcast](#CreateABroadcast)
-* [Destinations](#Destinations)
-* [Manage Your Broadcasts](#ManageYourBroadcasts)
-  + [Run History](#RunHistory)
-* [Snapshots](#Snapshots)
-* [Troubleshooting and FAQs](#Troubleshooting)
-* [For Developers: Webhook Payload](#ForDevelopersWebhookPayload)
+- [What You'll Need](#what-youll-need)
+- [How It Works](#how-it-works)
+- [Where to Find Broadcast](#where-to-find-broadcast)
+- [Create a Broadcast](#create-a-broadcast)
+- [Destinations](#destinations)
+- [Manage Your Broadcasts](#manage-your-broadcasts)
+  - [Run History](#run-history)
+- [Snapshots](#snapshots)
+- [Troubleshooting and FAQs](#troubleshooting-and-faqs)
+- [For Developers: Webhook Payload](#for-developers-webhook-payload)
 
 Broadcast takes a picture of a dashboard on a schedule you choose and delivers it to the people who need it. It can be sent by email, to a Microsoft Teams channel, to your own system through a webhook, or as a PDF saved in OptiSigns.
 
@@ -25,9 +25,9 @@ Use it to send the weekly KPI dashboard to leadership every Monday morning, post
 
 ## What You'll Need
 
-* An OptiSigns account on the [**Pro Plus**, **Engage** or **Enterprise**](https://www.optisigns.com/pricing) plan.
-* An **account admin** role - Owner, Admin or Super Admin.
-* At least one asset worth capturing. This is usually a BI dashboard such as Power BI, Tableau, Grafana or Looker Studio, but can be anything you wish.
+- An OptiSigns account on the [**Pro Plus**, **Engage** or **Enterprise**](https://www.optisigns.com/pricing) plan.
+- An **account admin** role - Owner, Admin or Super Admin.
+- At least one asset worth capturing. This is usually a BI dashboard such as Power BI, Tableau, Grafana or Looker Studio, but can be anything you wish.
 
 |  |
 | --- |
@@ -42,9 +42,9 @@ On each scheduled run OptiSigns opens each asset, waits for it to render, captur
 
 You will provide:
 
-* Which asset(s) to capture
-* Where to send them
-* How often (scheduled, just once, etc.)
+- Which asset(s) to capture
+- Where to send them
+- How often (scheduled, just once, etc.)
 
 Creating a broadcast does not run it. Use **Run now** when you want to see the result immediately. Every snapshot sent is filed under the **Snapshots** tab so you can see it again when you want.
 
@@ -52,8 +52,10 @@ Creating a broadcast does not run it. Use **Run now** when you want to see the r
 
 ## Where to Find Broadcast
 
-* **Settings** > **Data & Monitoring** > **Broadcast** - the main page, with two tabs: **Broadcasts** and **Snapshots**.
-* **Files/Assets** - an asset's three-dot menu has **Add to Broadcast**, and **Show Broadcasts Using This** to see which broadcasts already include it.
+- **Settings** > **Data & Monitoring** > **Broadcast** - the main page, with two tabs: **Broadcasts** and **Snapshots**.
+- **Files/Assets** - an asset's three-dot menu has **Add to Broadcast**, and **Show Broadcasts Using This** to see which broadcasts already include it.
+
+![Broadcast page with the Broadcasts and Snapshots tabs and the New broadcast button](https://support.optisigns.com/hc/article_attachments/55416153771283)
 
 ---
 
@@ -63,7 +65,11 @@ Go to **Settings** > **Broadcast** and select **New broadcast**.
 
 Enter a **Broadcast name**. This is what recipients see as the title of the message.
 
-Under **Send to**, select a destination icon. For more information on these, see [Destinations](#Destinations) below. Each one opens as a card you fill in and then select **Done** on. Once you have added one, the remaining destinations appear under **Add more:**
+![New broadcast dialog showing name, Send to, Selected assets and schedule fields](https://support.optisigns.com/hc/article_attachments/55416180665363)
+
+Under **Send to**, select a destination icon. For more information on these, see [Destinations](#destinations) below. Each one opens as a card you fill in and then select **Done** on. Once you have added one, the remaining destinations appear under **Add more:**
+
+![Email destination expanded showing Recipients, Subject and the Needs setup badge](https://support.optisigns.com/hc/article_attachments/55416167605779)
 
 Next to **Selected assets**, select **Change** and choose one or more assets.
 
@@ -74,9 +80,9 @@ Next to **Selected assets**, select **Change** and choose one or more assets.
 
 When you select more than one asset, a **Delivery mode** option appears:
 
-* **One message with all items** - a single message containing every snapshot. This is the default.
-* **One message per item** - a separate message for each asset.
-* **Combined PDF** - one PDF containing all the snapshots.
+- **One message with all items** - a single message containing every snapshot. This is the default.
+- **One message per item** - a separate message for each asset.
+- **Combined PDF** - one PDF containing all the snapshots.
 
 With a single asset the option is hidden.
 
@@ -92,10 +98,10 @@ Select **Create**. The broadcast is saved and scheduled, but does not run until 
 
 The following are the destinations you can send a Broadcast to:
 
-* **Email -** Input several email addresses. These addresses will receive an email containing the snapshot(s) you've set the Broadcast up to take.
-* **Microsoft Teams -** Input a Teams webhook URL. This will create a card in your Teams channel with the snapshots. For more on this, see [How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast](https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast).
-* **Webhook** - A generic Webhook URL. This will send a JSON POST request to the webhook containing links to the snapshots.
-* **PDF** - For this, input nothing. A PDF will be filed under the Snapshots tab each run, and can be disseminated however you wish.
+- **Email -** Input several email addresses. These addresses will receive an email containing the snapshot(s) you've set the Broadcast up to take.
+- **Microsoft Teams -** Input a Teams webhook URL. This will create a card in your Teams channel with the snapshots. For more on this, see [How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast](https://support.optisigns.com/hc/en-us/articles/55416186918163-How-to-Get-a-Microsoft-Teams-Webhook-URL-for-OptiSigns-Broadcast).
+- **Webhook** - A generic Webhook URL. This will send a JSON POST request to the webhook containing links to the snapshots.
+- **PDF** - For this, input nothing. A PDF will be filed under the Snapshots tab each run, and can be disseminated however you wish.
 
 Every delivered message carries a link back to that broadcast's settings in OptiSigns.
 
@@ -109,11 +115,11 @@ Use the **Active** switch to pause a broadcast without deleting it. A paused bro
 
 From a broadcast's **...** menu:
 
-* **Run now** - capture and deliver immediately, outside the schedule. Unavailable while a run is already in progress.
-* **Edit** - change the name, assets, destinations or schedule.
-* **Duplicate** - create a paused copy, ready to adjust.
-* **View run history** - every run with its status and per-destination result.
-* **Delete**.
+- **Run now** - capture and deliver immediately, outside the schedule. Unavailable while a run is already in progress.
+- **Edit** - change the name, assets, destinations or schedule.
+- **Duplicate** - create a paused copy, ready to adjust.
+- **View run history** - every run with its status and per-destination result.
+- **Delete**.
 
 ### Run History
 
@@ -179,21 +185,9 @@ Each run sends a POST request with a JSON body like this:
 }
 ```
 
-* artifacts[].url are signed links that expire after 7 days - download them if you need to keep them.
-* reportId (the same value as broadcastId) and artifactUrl / artifactContentType (the first artifact) are also sent, for older integrations.
-* For a run you started with Run now, scheduledFor is sent as manual: followed by a timestamp rather than an ISO date.
-* Respond with a 2xx status. Any other response is recorded as a failed delivery in the run history, where it can be retried.
+- artifacts[].url are signed links that expire after 7 days - download them if you need to keep them.
+- reportId (the same value as broadcastId) and artifactUrl / artifactContentType (the first artifact) are also sent, for older integrations.
+- For a run you started with Run now, scheduledFor is sent as manual: followed by a timestamp rather than an ISO date.
+- Respond with a 2xx status. Any other response is recorded as a failed delivery in the run history, where it can be retried.
 
 ---
-
-## Related Articles
-
-* [How to Get a Microsoft Teams Webhook URL for OptiSigns Broadcast](https://support.optisigns.com/hc/en-us/articles/55416186918163?ref=related)
-* [How to Display Microsoft Power BI Dashboards & Reports with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360024859713?ref=related)
-* [How to Display a Snowflake Dashboard with OptiSigns](https://support.optisigns.com/hc/en-us/articles/53028011485715?ref=related)
-* [Advanced: Proof of Play (or Playback report)](https://support.optisigns.com/hc/en-us/articles/360058936513?ref=related)
-* [How to Display Datadog Dashboards on OptiSigns](https://support.optisigns.com/hc/en-us/articles/56493703696659?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

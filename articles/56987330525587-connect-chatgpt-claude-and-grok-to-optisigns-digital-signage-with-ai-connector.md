@@ -6,12 +6,12 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/56987330525587-Conn
 
 ### In this article, we'll connect your AI assistant to OptiSigns and show what you can ask it to do.
 
-* [What You'll Need](#WhatYoullNeed)
-* [Add OptiSigns to Your AI Assistant](#AddOptiSignsToYourAIAssistant)
-* [Sign In and Allow Access](#SignInAndAllowAccess)
-* [Upload Files](#UploadFiles)
-* [What You Can Ask](#WhatYouCanAsk)
-* [Troubleshooting](#Troubleshooting)
+- [What You'll Need](#what-youll-need)
+- [Add OptiSigns to Your AI Assistant](#add-optisigns-to-your-ai-assistant)
+- [Sign In and Allow Access](#sign-in-and-allow-access)
+- [Upload Files](#upload-files)
+- [What You Can Ask](#what-you-can-ask)
+- [Troubleshooting](#troubleshooting)
 
 With the OptiSigns AI Connector, you can update your screens by asking the AI assistant you already use. Tell ChatGPT, Claude or Grok what you want, and it uploads files, builds playlists, sets schedules, pairs screens and pushes content to them for you.
 
@@ -24,14 +24,14 @@ With the OptiSigns AI Connector, you can update your screens by asking the AI as
 
 ## What You'll Need
 
-* An OptiSigns account on any plan. The AI Connector is included at no extra cost and is on for every account, so there is nothing to turn on.
-* One of these AI assistants:
-  + **ChatGPT**
-  + **Claude**, on claude.ai, the Claude desktop app or the mobile app
-  + **Grok**
-  + The coding agents **Claude Code**, **Codex** or **OpenCode**
-* On ChatGPT Business and Enterprise, or Claude Team and Enterprise, an admin may need to add OptiSigns for you.
-* A web browser for the one-time sign-in.
+- An OptiSigns account on any plan. The AI Connector is included at no extra cost and is on for every account, so there is nothing to turn on.
+- One of these AI assistants:
+  - **ChatGPT**
+  - **Claude**, on claude.ai, the Claude desktop app or the mobile app
+  - **Grok**
+  - The coding agents **Claude Code**, **Codex** or **OpenCode**
+- On ChatGPT Business and Enterprise, or Claude Team and Enterprise, an admin may need to add OptiSigns for you.
+- A web browser for the one-time sign-in.
 
 ---
 
@@ -44,6 +44,8 @@ OptiSigns is listed in the ChatGPT and Claude app directories, so you can add it
 ### Claude
 
 Open the [OptiSigns listing in Claude's directory](https://claude.ai/directory/optisigns) and add it. If you aren't signed in to Claude yet, select **Sign in to add** first. This also sets up the Claude desktop and mobile apps.
+
+![Claude directory listing for OptiSigns with the Sign in to add button highlighted](https://support.optisigns.com/hc/article_attachments/58385136770707)
 
 To add it as a custom connector instead, go to **Settings** > **Connectors** > **Add** > **Add custom connector**. Enter **OptiSigns** and the Server URL, select **Add**, then select **Connect**. On Team and Enterprise plans, an organization owner adds the connector.
 
@@ -94,7 +96,11 @@ codex mcp login optisigns
 
 When you connect, your assistant opens the OptiSigns sign-in page. Log in with your OptiSigns email and password, or with Google or Microsoft.
 
+![OptiSigns sign-in page with Sign in with Google, Sign in with Microsoft and an email field](https://support.optisigns.com/hc/article_attachments/58385136771347)
+
 OptiSigns then lists what the assistant is asking to do in your account. Review it and select **Allow**. The assistant never sees your password, and it can only do what you allow and what your OptiSigns role permits.
+
+![Authorize ChatGPT page listing the permissions ChatGPT is requesting, with the Allow button highlighted](https://support.optisigns.com/hc/article_attachments/58385109832979)
 
 To check that it works, start a new chat and ask: "Which playlists are in my account?"
 
@@ -111,9 +117,9 @@ One connection covers every team you belong to, and it can't be limited to one t
 
 Each assistant has its own way to send a file to OptiSigns:
 
-* **ChatGPT** - Drag the file into the chat. No other setup is needed.
-* **Claude** - Go to **Settings** > **Capabilities** and add `transforge-api.optisigns.com` to the allowed domains for code execution, then attach the file to your chat.
-* **Any assistant** - Paste a public link to the file, such as an image, video or PDF, and ask the assistant to upload it.
+- **ChatGPT** - Drag the file into the chat. No other setup is needed.
+- **Claude** - Go to **Settings** > **Capabilities** and add `transforge-api.optisigns.com` to the allowed domains for code execution, then attach the file to your chat.
+- **Any assistant** - Paste a public link to the file, such as an image, video or PDF, and ask the assistant to upload it.
 
 ---
 
@@ -121,16 +127,16 @@ Each assistant has its own way to send a file to OptiSigns:
 
 Talk to your assistant like you would brief a coworker, and use the names from your account. For example:
 
-* "Upload this flyer and put it on the break room screen."
-* "Create a playlist called Weekly Specials from these four images, 10 seconds each."
-* "Play the Breakfast playlist every day from 6 to 11 and the Lunch playlist from 11 to 3."
-* "We're closed on Thanksgiving. Skip the lunch menu that day only."
-* "Why is the Lobby screen not playing?"
-* "Pair a new screen with code ABC123 and name it Front Desk."
-* "Set up our brand kit with these colors."
-* "Move all the holiday images into a new folder called Holidays 2026."
-* "Which screens show the Fall Campaign playlist? Duplicate it as Winter Campaign and put it on those same screens."
-* "Add a Dallas weather app to the Lobby playlist."
+- "Upload this flyer and put it on the break room screen."
+- "Create a playlist called Weekly Specials from these four images, 10 seconds each."
+- "Play the Breakfast playlist every day from 6 to 11 and the Lunch playlist from 11 to 3."
+- "We're closed on Thanksgiving. Skip the lunch menu that day only."
+- "Why is the Lobby screen not playing?"
+- "Pair a new screen with code ABC123 and name it Front Desk."
+- "Set up our brand kit with these colors."
+- "Move all the holiday images into a new folder called Holidays 2026."
+- "Which screens show the Fall Campaign playlist? Duplicate it as Winter Campaign and put it on those same screens."
+- "Add a Dallas weather app to the Lobby playlist."
 
 The assistant can pair and unpair screens, rename them and change their orientation. To find out why a screen isn't playing, it checks whether the screen is online and when it was last seen, what is assigned to it, its storage and its operating hours. It can also create and edit your brand kit, create folders, move items, and rename files, playlists, schedules and screens.
 
@@ -172,7 +178,7 @@ A connection lasts 30 days from when you first signed in. After that, sign in ag
 
 #### Claude Won't Upload a File
 
-Add `transforge-api.optisigns.com` to Claude's allowed domains, as described in [Upload Files](#UploadFiles), or paste a public link to the file instead.
+Add `transforge-api.optisigns.com` to Claude's allowed domains, as described in [Upload Files](#upload-files), or paste a public link to the file instead.
 
 #### Errors After Signing In, or the Assistant Can't Find Something
 
@@ -185,10 +191,3 @@ Use the exact names shown in the portal. If errors continue, remove the connecto
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the AI Connector.
 
 ---
-
-## Related Articles
-
-* [AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector](https://support.optisigns.com/hc/en-us/articles/57688527779219?ref=related)
-* [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)
-* [How to Integrate API and Publish API Data via OptiSync](https://support.optisigns.com/hc/en-us/articles/22875592994195?ref=related)
-* [OptiDev Add-on - Free Trial and Pricing](https://support.optisigns.com/hc/en-us/articles/54095075680275?ref=related)

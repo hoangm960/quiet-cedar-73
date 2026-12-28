@@ -4,6 +4,8 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/52113036672403-Room
 
 ---
 
+![](https://support.optisigns.com/hc/article_attachments/53289486957075)
+
 Your meeting rooms sit idle most of the day. OptiSigns **Room Integrations** put that screen time to work: when a room is between meetings, OptiSigns plays your content — announcements, dashboards, branding, menus, or emergency messages — right on the room display, and clears it the instant a meeting starts.
 
 No extra hardware. No app to install on the room. You connect your meeting-room platform once, and your rooms appear in OptiSigns ready to receive signage.
@@ -47,10 +49,10 @@ There is **no impact** on meeting quality, audio/video, screen sharing, or sched
 
 Once a room is activated it behaves like any other OptiSigns screen — assign an asset, playlist, or schedule. Common uses:
 
-* **Announcements & news** — company updates, HR news, events, policies
-* **Dashboards & KPIs** — Power BI, metrics, operational dashboards
-* **Branding & culture** — values, welcome messages, internal communications
-* **Emergency messaging** — critical alerts and time-sensitive instructions
+- **Announcements & news** — company updates, HR news, events, policies
+- **Dashboards & KPIs** — Power BI, metrics, operational dashboards
+- **Branding & culture** — values, welcome messages, internal communications
+- **Emergency messaging** — critical alerts and time-sensitive instructions
 
 ---
 
@@ -64,10 +66,10 @@ To set part of your pool aside for room integrations, use **Manage** on the Conn
 
 ## What you'll need
 
-* An **OptiSigns account** on a plan that includes Room Integrations. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate.
-* The **Owner** or **Admin** role in OptiSigns.
-* Admin access to your meeting-room platform to authorize the one-time connection.
-* At least one room that's online and signed in on the platform you're connecting.
+- An **OptiSigns account** on a plan that includes Room Integrations. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate.
+- The **Owner** or **Admin** role in OptiSigns.
+- Admin access to your meeting-room platform to authorize the one-time connection.
+- At least one room that's online and signed in on the platform you're connecting.
 
 ---
 
@@ -75,10 +77,10 @@ To set part of your pool aside for room integrations, use **Manage** on the Conn
 
 Pick your platform and follow its setup guide:
 
-* [**Connect Zoom Rooms →**](https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage)
-* [**Connect Cisco Webex Rooms →**](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
-* [**Connect Microsoft Teams Rooms →**](https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage)
-* [**Connect Google Meet Hardware →**](https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage)
+- [**Connect Zoom Rooms →**](https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage)
+- [**Connect Cisco Webex Rooms →**](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
+- [**Connect Microsoft Teams Rooms →**](https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage)
+- [**Connect Google Meet Hardware →**](https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage)
 
 ---
 
@@ -96,12 +98,6 @@ Pick your platform and follow its setup guide:
 
 **What happens if I disconnect a platform?** Disconnecting stops syncing and removes the OptiSigns signage URL from your rooms. Rooms you already activated keep their licenses unless you remove them. You can reconnect at any time.
 
+![OptiSigns Room Integrations — one place to manage and push digital signage to all your meeting room systems](https://support.optisigns.com/hc/article_attachments/52113329657491)
+
 ---
-
-## Related articles
-
-* [Connect Zoom Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage)
-* [Connect Cisco Webex Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
-* [Connect Microsoft Teams Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage)
-* [Connect Google Meet Hardware to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52412502456083-Connect-Google-Meet-Hardware-to-OptiSigns-Digital-Signage)
-* [OptiSigns Help Center](https://support.optisigns.com/hc/en-us)

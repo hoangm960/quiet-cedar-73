@@ -6,11 +6,11 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/55416186918163-How-
 
 ### In this article, we'll create a Microsoft Teams Workflows webhook URL and paste it into an OptiSigns Broadcast, so your scheduled snapshots post straight into a Teams channel.
 
-* [What You'll Need](#WhatYoullNeed)
-* [Create the Webhook in Teams](#CreateTheWebhookInTeams)
-* [Add It to Your Broadcast](#AddItToYourBroadcast)
-* [What Appears in Teams](#WhatAppearsInTeams)
-* [Troubleshooting](#Troubleshooting)
+- [What You'll Need](#what-youll-need)
+- [Create the Webhook in Teams](#create-the-webhook-in-teams)
+- [Add It to Your Broadcast](#add-it-to-your-broadcast)
+- [What Appears in Teams](#what-appears-in-teams)
+- [Troubleshooting](#Troubleshooting)
 
 To deliver an OptiSigns Broadcast to a Microsoft Teams channel, OptiSigns needs a Workflows webhook URL for that channel. You create it once in Teams using the built-in Workflows app, then paste it into your broadcast.
 
@@ -18,8 +18,8 @@ To deliver an OptiSigns Broadcast to a Microsoft Teams channel, OptiSigns needs 
 
 ## What You'll Need
 
-* Permission to add workflows to the Teams channel. If **Workflows** isn't available on the channel menu, ask your Microsoft 365 administrator.
-* An OptiSigns account with Broadcast. See [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331) for what Broadcast is and which plans include it.
+- Permission to add workflows to the Teams channel. If **Workflows** isn't available on the channel menu, ask your Microsoft 365 administrator.
+- An OptiSigns account with Broadcast. See [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331) for what Broadcast is and which plans include it.
 
 |  |
 | --- |
@@ -32,11 +32,19 @@ To deliver an OptiSigns Broadcast to a Microsoft Teams channel, OptiSigns needs 
 
 In Microsoft Teams, open the **channel** where you want snapshots to appear. Select **... (More options)** next to the channel name, then choose **Workflows**.
 
+![Teams More options menu open with Workflows highlighted](https://support.optisigns.com/hc/article_attachments/55442604366611)
+
 Search for the template **Send webhook alerts to a channel** and select it.
+
+![Workflows template picker with Send webhook alerts to a channel highlighted](https://support.optisigns.com/hc/article_attachments/55442575138323)
 
 The template opens its **Parameters**. Because you started from the channel, **Team the channel is in** and **Channel** are already filled in - check them, then select **Save**.
 
+![Send webhook alerts to channel parameters: Team the channel is in, Channel, and Save](https://support.optisigns.com/hc/article_attachments/55442609134611)
+
 When Teams confirms the workflow was created, select **Copy webhook link**.
+
+![Created workflow showing the Copy webhook link button and Active status](https://support.optisigns.com/hc/article_attachments/55442587811091)
 
 The URL starts with https:// and contains /workflows/.
 
@@ -77,13 +85,3 @@ The workflow may have been turned off or deleted, or its owner may have lost acc
 Check that you're looking at the channel chosen when the workflow was created, and that the workflow wasn't later edited to post somewhere else.
 
 ---
-
-## Related Articles
-
-* [Broadcast: Send Scheduled Snapshots of Your Dashboards](https://support.optisigns.com/hc/en-us/articles/55416185869331?ref=related)
-* [How to Use OptiSigns with Microsoft Teams Rooms](https://support.optisigns.com/hc/en-us/articles/36911639377683?ref=related)
-* [How to Display Microsoft Teams Chat on OptiSigns](https://support.optisigns.com/hc/en-us/articles/4417940565139?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).

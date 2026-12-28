@@ -6,13 +6,15 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/54095075680275-Opti
 
 ### In this article, we'll go over how the OptiDev add-on works, what it costs, and how its free trial works.
 
-* [What You'll Need and What OptiDev Does](#WhatYouNeed)
-* [Add-on Licenses and Pricing](#HowLicensesWork)
-* [What's Included Every Month](#WhatsIncluded)
-* [Free Trial](#FreeTrial)
-* [Changing or Cancelling Your Add-on](#AddingRemovingLicense)
+- [What You'll Need and What OptiDev Does](#WhatYouNeed)
+- [Add-on Licenses and Pricing](#HowLicensesWork)
+- [What's Included Every Month](#whats-included-every-month)
+- [Free Trial](#free-trial)
+- [Changing or Cancelling Your Add-on](#AddingRemovingLicense)
 
 The OptiDev add-on lets you build custom, AI-powered apps and put them straight on your screens. This includes, but is not limited to, dashboards, directories, menus and kiosks.
+
+![OptiDev logo](https://support.optisigns.com/hc/article_attachments/58344193558291)
 
 This article covers what it costs, what's included each month, how the 14-day free trial works, and what happens when you change or cancel the add-on.
 
@@ -22,12 +24,14 @@ This article covers what it costs, what's included each month, how the 14-day fr
 
 To get started with an OptiDev add-on, you'll need:
 
-* **An OptiSigns account** - [Standard Plan or higher](https://www.optisigns.com/pricing).
-* **Billing access** - Owner, Admin or Super Admin permissions.
-* **A player** - An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported).
-* **A screen** - [Set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
+- **An OptiSigns account** - [Standard Plan or higher](https://www.optisigns.com/pricing).
+- **Billing access** - Owner, Admin or Super Admin permissions.
+- **A player** - An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653-What-hardware-and-devices-are-supported).
+- **A screen** - [Set up and paired with OptiSigns](https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide).
 
 Once the add-on is active, OptiDev is available from the **OptiDev** tab in your account. There's nothing to install and nothing to configure.
+
+![OptiDev tab with the Your screens. Anything you can describe. prompt box](https://support.optisigns.com/hc/article_attachments/58344193560211)
 
 ---
 
@@ -35,17 +39,17 @@ Once the add-on is active, OptiDev is available from the **OptiDev** tab in your
 
 Describe the app you want in plain language and OptiDev builds it on your real data. Then you refine it by asking for changes. It covers four broad categories:
 
-* **Dashboards** - Live sales figures, KPIs, production or support metrics.
-* **Kiosks and signage** - Interactive check-in, catalogs, self-service lookups, menus and price boards, directories and wayfinding.
-* **Internal tools** - Schedulers, calendars, company databases and more.
-* **External data** - Connect to external APIs to pull any kind of data you can imagine.
+- **Dashboards** - Live sales figures, KPIs, production or support metrics.
+- **Kiosks and signage** - Interactive check-in, catalogs, self-service lookups, menus and price boards, directories and wayfinding.
+- **Internal tools** - Schedulers, calendars, company databases and more.
+- **External data** - Connect to external APIs to pull any kind of data you can imagine.
 
 Your apps use your own data. OptiDev connects to databases (PostgreSQL, MySQL, MongoDB, BigQuery, Snowflake), spreadsheets (Google Sheets), and business tools including Stripe, HubSpot, Salesforce, Zendesk, Notion and Slack. A sales dashboard shows your real numbers instead of something you have to keep updating by hand.
 
 Two things make OptiDev different from adding a normal asset:
 
-* **Apps go straight to your screens** - Build one in the **OptiDev** tab and push it to your screens right away.
-* **Apps stay current** - Change the project and every screen showing it picks up the change automatically. Nothing to re-upload, nothing to re-assign.
+- **Apps go straight to your screens** - Build one in the **OptiDev** tab and push it to your screens right away.
+- **Apps stay current** - Change the project and every screen showing it picks up the change automatically. Nothing to re-upload, nothing to re-assign.
 
 ---
 
@@ -53,7 +57,7 @@ Two things make OptiDev different from adding a normal asset:
 
 OptiDev is sold in add-on licenses, and one add-on license covers one screen.
 
-An add-on license does two things: it entitles a screen to show an OptiDev app, and it sizes your monthly allowances. More add-on licenses means more AI credits and more cloud balance. See [What's Included Every Month](#WhatsIncluded).
+An add-on license does two things: it entitles a screen to show an OptiDev app, and it sizes your monthly allowances. More add-on licenses means more AI credits and more cloud balance. See [What's Included Every Month](#whats-included-every-month).
 
 Your add-on licenses are counted separately from your OptiSigns screens, so you can have 3 OptiDev add-on licenses while running 20 screens on OptiSigns.
 
@@ -83,8 +87,8 @@ You're billed in your account's currency, and tax is added on top where it appli
 
 Your add-on includes two separate allowances, and they do different jobs:
 
-* **AI credits** - Build your apps.
-* **Cloud balance** - Keeps your published apps running in the background.
+- **AI credits** - Build your apps.
+- **Cloud balance** - Keeps your published apps running in the background.
 
 The simplest way to think about it: AI credits build the app, cloud balance keeps it running. Creating and refining an app uses AI credits. Once that app is published to a screen it stops using credits and draws on your cloud balance instead, which is used by app refreshes.
 
@@ -117,8 +121,8 @@ If you need more of either before the reset, you can top up inside OptiDev at an
 
 Your screens keep playing. Anything already published stays on screen and keeps running normally.
 
-* **Out of AI credits** - You can't build or refine apps until your allowance resets or you top up.
-* **Out of cloud balance** - You can't publish a new app or activate OptiDev Cloud on a project until you add funds.
+- **Out of AI credits** - You can't build or refine apps until your allowance resets or you top up.
+- **Out of cloud balance** - You can't publish a new app or activate OptiDev Cloud on a project until you add funds.
 
 ---
 
@@ -126,22 +130,28 @@ Your screens keep playing. Anything already published stays on screen and keeps 
 
 The OptiDev add-on includes a 14-day free trial covering 3 screens. To start it, open the account menu, choose **Subscription Plan**, and click **Start Trial** on the **OptiDev** card under **Account Add-Ons**.
 
+![OptiDev card under Account Add-Ons with the Start Trial button highlighted](https://support.optisigns.com/hc/article_attachments/58344193562131)
+
 You'll see **Activate Trial**: "Start your 14-day OptiDev trial? It includes 100 AI credits every month and 3 screen licenses. After the trial it renews at $30.00/mo." Click **Activate Trial**.
+
+![Activate Trial dialog for the 14-day OptiDev trial with the Cancel and Activate Trial buttons](https://support.optisigns.com/hc/article_attachments/58344182972179)
 
 You can also start from the **OptiDev** tab: describe your app and click **Build it**, and you'll see **Try for free**. Click **Create your app** to start the trial.
 
+![Try for free pop-up on the OptiDev tab with the Create your app button](https://support.optisigns.com/hc/article_attachments/58344193564051)
+
 A few things to know before you start it:
 
-* **One trial per account** - Once it's been used it can't be started again, even if you cancelled it before it ended. You can still buy the add-on at any time afterwards.
-* **During your OptiSigns free trial** - You can start it, but read [When the Trial Ends](#WhenTheTrialEnds) for what happens when the two trials overlap.
-* **On the Free Plan** - You'll be prompted to upgrade to Standard first.
+- **One trial per account** - Once it's been used it can't be started again, even if you cancelled it before it ended. You can still buy the add-on at any time afterwards.
+- **During your OptiSigns free trial** - You can start it, but read [When the Trial Ends](#when-the-trial-ends) for what happens when the two trials overlap.
+- **On the Free Plan** - You'll be prompted to upgrade to Standard first.
 
 ### When the Trial Ends
 
 Your trial converts to a paid add-on automatically. At the end of the 14 days we charge the payment method on your account, and OptiDev carries on without interruption.
 
-* **To keep OptiDev** - Do nothing. Billing starts automatically when the trial ends.
-* **To avoid being charged** - Cancel before the 14 days are up. There's no charge if you cancel during the trial, and the trial ends right away.
+- **To keep OptiDev** - Do nothing. Billing starts automatically when the trial ends.
+- **To avoid being charged** - Cancel before the 14 days are up. There's no charge if you cancel during the trial, and the trial ends right away.
 
 |  |
 | --- |
@@ -160,9 +170,11 @@ If payment fails, the add-on is switched off rather than left running, and OptiD
 
 Change your add-on license count with **Update Licenses** on the **OptiDev** card of the **Subscription Plan** page.
 
-* **Adding licenses** - Charged right away for the rest of your billing period.
-* **Removing licenses** - Scheduled for your next renewal: "No charge today. From [date]: [count] OptiDev licenses. No credit for the rest of the billing period." Click **Schedule decrease**. Your current licenses keep working until then.
-* **Enable for all screens** - Turn this on and your add-on license count follows your total OptiSigns screen count automatically. Add screens to your account later and your OptiDev coverage, and cost, follows with no separate action. Leave it off to keep OptiDev on a fixed number of screens.
+![Update OptiDev Add-on dialog with the license counter and the Enable for all screens option](https://support.optisigns.com/hc/article_attachments/58344193565715)
+
+- **Adding licenses** - Charged right away for the rest of your billing period.
+- **Removing licenses** - Scheduled for your next renewal: "No charge today. From [date]: [count] OptiDev licenses. No credit for the rest of the billing period." Click **Schedule decrease**. Your current licenses keep working until then.
+- **Enable for all screens** - Turn this on and your add-on license count follows your total OptiSigns screen count automatically. Add screens to your account later and your OptiDev coverage, and cost, follows with no separate action. Leave it off to keep OptiDev on a fixed number of screens.
 
 You can't reduce your license count below 3, or below the number of screens currently using OptiDev. Remove OptiDev from individual screens first, then lower the count. To go below 3, cancel OptiDev.
 
@@ -176,9 +188,9 @@ On the **Subscription Plan** page, click the **⋮** menu on the **OptiDev** car
 
 You'll see **Cancel OptiDev Add-on?**: "OptiDev stays active until [date]. No credit." On that date:
 
-* You will lose access to OptiDev.
-* Your credits will stop refreshing.
-* No further charges will apply.
+- You will lose access to OptiDev.
+- Your credits will stop refreshing.
+- No further charges will apply.
 
 Your remaining credits will be kept intact and available when you reactivate. Click **Cancel Add-on** to confirm, or **Close**.
 
@@ -193,10 +205,3 @@ While the cancellation is scheduled, the OptiDev card shows when it ends. To kee
 Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with the OptiDev add-on.
 
 ---
-
-## Related Articles
-
-* [AI Tools in OptiSigns: OptiBot, AI Designer, OptiDev and the AI Connector](https://support.optisigns.com/hc/en-us/articles/57688527779219?ref=related)
-* [Connect ChatGPT, Claude and Grok to OptiSigns Digital Signage with AI Connector](https://support.optisigns.com/hc/en-us/articles/56987330525587?ref=related)
-* [Host your HTML/JS or Create your own Web App with Hosted Website](https://support.optisigns.com/hc/en-us/articles/7592123111699?ref=related)
-* [Build Integrations Using the OptiSigns Enterprise App](https://support.optisigns.com/hc/en-us/articles/13320135306515?ref=related)

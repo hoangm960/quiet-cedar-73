@@ -27,10 +27,10 @@ This guide covers the **two ways to connect Google Meet hardware to OptiSigns**,
 
 ## What you'll need
 
-* **An OptiSigns account** on a plan that includes device management (MDM / room integrations), with the **Owner** or **Super Admin** role. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate signage on.
-* **Google Meet hardware** (ChromeOS-based Meet devices) enrolled in your Google Workspace.
-* A **Google Workspace admin** who can paste a signage URL in the Admin Console.
-* **For the Service Account method only:** a Google Workspace **super-admin** who can create a service account and grant domain-wide delegation.
+- **An OptiSigns account** on a plan that includes device management (MDM / room integrations), with the **Owner** or **Super Admin** role. [Start a free trial](https://www.optisigns.com/free-trial) — you only pay for rooms you activate signage on.
+- **Google Meet hardware** (ChromeOS-based Meet devices) enrolled in your Google Workspace.
+- A **Google Workspace admin** who can paste a signage URL in the Admin Console.
+- **For the Service Account method only:** a Google Workspace **super-admin** who can create a service account and grant domain-wide delegation.
 
 ---
 
@@ -44,6 +44,8 @@ OptiSigns generates a secure **signage URL** for each screen you want to show on
 
 In OptiSigns, open **Devices** in the top navigation, then in the left sidebar under **Room Integrations**, click **Google Meet**. If you haven't connected yet, you'll see the connect methods.
 
+![OptiSigns Google Meet — choose how to connect: Signage URL (recommended), Service Account, and Marketplace OAuth (coming soon)](https://support.optisigns.com/hc/article_attachments/52412499875091)
+
 Pick your method below.
 
 ---
@@ -55,6 +57,8 @@ No Google Cloud setup. You'll mint a URL in OptiSigns, give it content, and past
 ### Step 1 — Mint a Signage URL
 
 On the **Signage URL** card, click **Mint URLs**. In the **New Signage URL** dialog, give the URL a **Name** (for example, your room or location). The optional **Target label** is just a note to help you remember where you'll paste it; it doesn't control anything. Click **Next**.
+
+![The New Signage URL dialog — name the URL, then click Next](https://support.optisigns.com/hc/article_attachments/52412466531475)
 
 ### Step 2 — Assign content
 
@@ -78,6 +82,8 @@ This connects a **read-only** Google Cloud service account so OptiSigns can disc
 
 On the **Service Account** card, click **View setup steps**. OptiSigns walks you through creating the service account and lists the two read-only scopes it needs.
 
+![The setup-steps dialog — the five steps and the two read-only Admin SDK scopes; use Copy all scopes](https://support.optisigns.com/hc/article_attachments/52412466682259)
+
 In the Google Cloud Console (as a Workspace super-admin):
 
 1. Create a project and enable the **Admin SDK API**.
@@ -93,14 +99,18 @@ In the Google Cloud Console (as a Workspace super-admin):
 
 Back on the **Service Account** card, click **Add Service Account** and fill in:
 
-* **Display Name** — any label (for example, `Acme Workspace`)
-* **Service Account Email** — from the JSON key
-* **Impersonation Email** — a Workspace **super-admin** email the service account will impersonate (a dedicated admin is recommended)
-* **Service Account JSON Key** — paste the entire downloaded JSON file
+- **Display Name** — any label (for example, `Acme Workspace`)
+- **Service Account Email** — from the JSON key
+- **Impersonation Email** — a Workspace **super-admin** email the service account will impersonate (a dedicated admin is recommended)
+- **Service Account JSON Key** — paste the entire downloaded JSON file
 
 Click **Test Connection**. OptiSigns validates the credentials against Google and shows your workspace domain on success — then **Save & Connect** lights up. Click it.
 
+![The Add Service Account dialog — fill the fields, then Test Connection before Save & Connect](https://support.optisigns.com/hc/article_attachments/52412503183251)
+
 Within a few minutes your Meet hardware appears in the **Devices** tab, each with its model and live online/offline status.
+
+![The connected Devices tab — discovered Google Meet hardware with status and model](https://support.optisigns.com/hc/article_attachments/52412490811667)
 
 ### Put content on a room
 
@@ -127,18 +137,3 @@ Activating signage on a Meet room uses **one screen license** from your OptiSign
 **Content shows but doesn't clear when a meeting starts.** This is handled by Google's Meet hardware signage behavior — content displays only while the room is idle and returns to the Meet UI on a call.
 
 ---
-
-## Need help?
-
-* Email: [support@optisigns.com](mailto:support@optisigns.com)
-* More guides: [support.optisigns.com](https://support.optisigns.com)
-* Related: [Connect Zoom Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52069065128723-Connect-Zoom-Rooms-to-OptiSigns-Digital-Signage) · [Connect Microsoft Teams Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/52350277262483-Connect-Microsoft-Teams-Rooms-to-OptiSigns-Digital-Signage) · [Connect Cisco Webex Rooms to OptiSigns](https://support.optisigns.com/hc/en-us/articles/51343184586643-Connect-Cisco-Webex-Rooms-to-OptiSigns-Digital-Signage)
-
----
-
-## Related Articles
-
-* [Room Integrations: Turn Your Meeting Rooms into Digital Signage](https://support.optisigns.com/hc/en-us/articles/52113036672403?ref=related)
-* [Connect Microsoft Teams Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52350277262483?ref=related)
-* [Connect Zoom Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/52069065128723?ref=related)
-* [Connect Cisco Webex Rooms to OptiSigns Digital Signage](https://support.optisigns.com/hc/en-us/articles/51343184586643?ref=related)

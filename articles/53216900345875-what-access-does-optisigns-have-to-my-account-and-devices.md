@@ -4,11 +4,11 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/53216900345875-What
 
 ---
 
-* [The Basics](#Basics)
-* [Why our Team Might Access Your Account](#Why)
-* [How our Remote Device Support Works](#RemoteDeviceSupport)
-* [How you Stay in Control](#Control)
-* [Frequently Asked Questions](#FAQ)
+- [The Basics](#the-basics)
+- [Why our Team Might Access Your Account](#why-our-team-might-access-your-account)
+- [How our Remote Device Support Works](#how-our-remote-device-support-works)
+- [How you Stay in Control](#how-you-stay-in-control)
+- [Frequently Asked Questions](#frequently-asked-questions)
 
 Your content, screens, and account are yours. OptiSigns is built so you keep control of your devices, and our team can help you when something goes wrong.
 
@@ -24,11 +24,11 @@ Our support team can sign in to your account to help troubleshoot. We will not u
 
 Connections are encrypted. Every access and every change is logged, auditable, and available to you. A change might include:
 
-* A recreated asset,
-* Test assets,
-* Test playlists,
-* Test schedules,
-* Etc.
+- A recreated asset,
+- Test assets,
+- Test playlists,
+- Test schedules,
+- Etc.
 
 And, critically, we never rent or sell your data.
 
@@ -54,6 +54,8 @@ Making a change to your actual device requires **Remote Support Access**, which 
 
 To turn on Remote Support Access, go to **Preferences** in your Account tab:
 
+![](https://support.optisigns.com/hc/article_attachments/53216937405075)
+
 This allows our support team to remotely access your devices.
 
 What we can't access: the screen shows the content you've chosen to display publicly. It is not a camera, and we cannot collect your passwords or personal information from the device.
@@ -62,10 +64,10 @@ What we can't access: the screen shows the content you've chosen to display publ
 
 ## How you Stay in Control
 
-* **Remote Support Access (changes):** off by default. Turn it on or off anytime in **Account Settings**. When it's off, we can still view diagnostics to help, but any change needs your approval first.
-* **SecureLink (the secure connection):** on by default so we can support the hardware we sold you. If your organization needs it fully disabled, contact us and we'll turn it off for your account.
-  + Note that this removes remote support for those devices, so we'll no longer be able to diagnose or fix them remotely.
-* **Your own team's access:** you decide who on *your* side can view and change things, using [Roles](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles), [Teams](https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels), and [Folder Security](https://support.optisigns.com/hc/en-us/articles/360044600474-Folder-Level-Permissions).
+- **Remote Support Access (changes):** off by default. Turn it on or off anytime in **Account Settings**. When it's off, we can still view diagnostics to help, but any change needs your approval first.
+- **SecureLink (the secure connection):** on by default so we can support the hardware we sold you. If your organization needs it fully disabled, contact us and we'll turn it off for your account.
+  - Note that this removes remote support for those devices, so we'll no longer be able to diagnose or fix them remotely.
+- **Your own team's access:** you decide who on *your* side can view and change things, using [Roles](https://support.optisigns.com/hc/en-us/articles/360046356113-Advanced-Security-Managing-User-Roles), [Teams](https://support.optisigns.com/hc/en-us/articles/360034883113-Working-with-Teams-and-Security-Levels), and [Folder Security](https://support.optisigns.com/hc/en-us/articles/360044600474-Folder-Level-Permissions).
 
 ---
 
@@ -112,11 +114,3 @@ No. We never sell or rent your data.
 Contact us at [support@optisigns.com](mailto:support@optisigns.com).
 
 ---
-
-## Related Articles
-
-* [Advanced Security: Managing User Roles](https://support.optisigns.com/hc/en-us/articles/360046356113?ref=related)
-* [User Management Example - Chain Restaurant or Retail Store with Multiple Locations](https://support.optisigns.com/hc/en-us/articles/43657735780627?ref=related)
-* [Setting Up Audit Logging](https://support.optisigns.com/hc/en-us/articles/4403332894867?ref=related)
-* [Disk Encryption](https://support.optisigns.com/hc/en-us/articles/40212027797523?ref=related)
-* [Data Residency and OptiSigns](https://support.optisigns.com/hc/en-us/articles/9169378546195?ref=related)
