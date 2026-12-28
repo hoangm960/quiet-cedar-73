@@ -1,7 +1,7 @@
 [project]
 name = "optisign"
 version = "0.1.0"
-description = "Add your description here"
+description = "OptiBot mini-clone: Zendesk scraper + Gemini File Search delta sync"
 readme = "README.md"
 authors = [
     { name = "hoangm960", email = "hoangm960@gmail.com" }
@@ -16,7 +16,7 @@ dependencies = [
 ]
 
 [project.scripts]
-optisign = "optisign:main"
+optisign = "optisign.main:main"
 
 [build-system]
 requires = ["uv_build>=0.14.0,<0.15.0"]
@@ -24,5 +24,10 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "pytest>=8.0.0",
     "types-requests>=2.33.0.20261030",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
