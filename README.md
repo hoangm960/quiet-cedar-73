@@ -52,7 +52,8 @@ Mount `articles/` and `manifest.json` as volumes to persist delta state across r
 - Workflow: `.github/workflows/daily-sync.yml` — runs daily at 06:00 UTC and on manual
   dispatch; uses repo secrets `GEMINI_API_KEY` and `GEMINI_STORE_NAME`, commits updated
   `articles/`, `manifest.json`, and `logs/last_run.json` back to persist state.
-- Job logs: https://github.com/&lt;USER&gt;/&lt;REPO&gt;/actions/workflows/daily-sync.yml
+- Job logs: https://github.com/hoangm960/quiet-cedar-73/actions/workflows/daily-sync.yml
+  (first successful run: https://github.com/hoangm960/quiet-cedar-73/actions/runs/52264558682)
 - Last-run artefact: [`logs/last_run.json`](logs/last_run.json)
 
 ## Vector store & chunking
