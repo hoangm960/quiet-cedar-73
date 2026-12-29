@@ -225,10 +225,10 @@
   },
   "53497007807251-device-management-and-mass-provisioning": {
     "file": "articles/53497007807251-device-management-and-mass-provisioning.md",
-    "hash": "a5d573f457c4bf0673859b61792a76008f8c3cd58c4266e8876b167ce795003f",
+    "hash": "e4c7a98b2b03a224d9f1382e49e5268c311a5cf3b1a1c90566db8ef889e01150",
     "id": 53497007807251,
     "title": "Device Management and Mass Provisioning",
-    "updated_at": "2026-11-25T17:47:47Z",
+    "updated_at": "2026-12-28T22:04:49Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/53497007807251-Device-Management-and-Mass-Provisioning"
   },
   "53952018650515-how-to-display-databricks-dashboards-on-optisigns": {
@@ -265,10 +265,10 @@
   },
   "55447693635731-how-to-display-grafana-dashboards-on-optisigns": {
     "file": "articles/55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
-    "hash": "a196b66437d741623218fb341396a24d9dcc0ec6cbc7c8c769c241d5dce187f5",
+    "hash": "5a8add48339759636c830ec7daab9f65ba2c2d72f60b19e6160c9b5be9cb5dbe",
     "id": 55447693635731,
     "title": "How to Display Grafana Dashboards on OptiSigns",
-    "updated_at": "2026-11-25T17:12:48Z",
+    "updated_at": "2026-12-28T18:19:10Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/55447693635731-How-to-Display-Grafana-Dashboards-on-OptiSigns"
   },
   "55450681344915-connect-sharepoint-news-to-optisigns-digital-signage": {
@@ -329,10 +329,10 @@
   },
   "56493703696659-how-to-display-datadog-dashboards-on-optisigns": {
     "file": "articles/56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
-    "hash": "342023efc1a207b73cb32df14ca7017e7a8f11dd9d55141effc8c97f16ce26ce",
+    "hash": "4c5170ec932774a3d063ca20757be016ac72000402a94e7f7965bc80a2a3c173",
     "id": 56493703696659,
     "title": "How to Display Datadog Dashboards on OptiSigns",
-    "updated_at": "2026-12-01T04:08:56Z",
+    "updated_at": "2026-12-28T18:18:48Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/56493703696659-How-to-Display-Datadog-Dashboards-on-OptiSigns"
   },
   "56498363329683-how-to-use-the-air-quality-index-app": {
@@ -406,5 +406,37 @@
     "title": "How to Use Trash to Restore Deleted Content",
     "updated_at": "2026-12-11T18:06:45Z",
     "url": "https://support.optisigns.com/hc/en-us/articles/58353855836307-How-to-Use-Trash-to-Restore-Deleted-Content"
+  },
+  "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email": {
+    "file": "articles/59039625496211-forgot-your-password-or-didn-t-get-the-reset-email.md",
+    "hash": "8120bd5113117a20399f5d6e8c02aadb069dab2b60700cc36dfd83260034b342",
+    "id": 59039625496211,
+    "title": "Forgot Your Password or Didn't Get the Reset Email",
+    "updated_at": "2026-12-28T17:10:52Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59039625496211-Forgot-Your-Password-or-Didn-t-Get-the-Reset-Email"
+  },
+  "59043693139603-optisigns-plans-and-pricing": {
+    "file": "articles/59043693139603-optisigns-plans-and-pricing.md",
+    "hash": "7eba5b55a5cc88e16d384608a4780fd4fa86860c69822f8cb1eee8a2b6415ea9",
+    "id": 59043693139603,
+    "title": "OptiSigns Plans and Pricing",
+    "updated_at": "2026-12-28T20:08:12Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043693139603-OptiSigns-Plans-and-Pricing"
+  },
+  "59043702015891-get-a-new-pairing-code-for-your-screen": {
+    "file": "articles/59043702015891-get-a-new-pairing-code-for-your-screen.md",
+    "hash": "4798d800806736304c0594fdeffe8c195ee5e3b91cf9c2682fa6ea82d33af15f",
+    "id": 59043702015891,
+    "title": "Get a New Pairing Code for Your Screen",
+    "updated_at": "2026-12-28T20:24:28Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043702015891-Get-a-New-Pairing-Code-for-Your-Screen"
+  },
+  "59043718910611-mute-a-screen-or-change-its-volume": {
+    "file": "articles/59043718910611-mute-a-screen-or-change-its-volume.md",
+    "hash": "9f4422ac1230ab7c3b7911f6a031d32671ccb60830f1f870e3b077616fcc334b",
+    "id": 59043718910611,
+    "title": "Mute a Screen or Change Its Volume",
+    "updated_at": "2026-12-28T20:16:12Z",
+    "url": "https://support.optisigns.com/hc/en-us/articles/59043718910611-Mute-a-Screen-or-Change-Its-Volume"
   }
 }
