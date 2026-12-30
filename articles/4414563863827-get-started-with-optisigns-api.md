@@ -7,7 +7,7 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/4414563863827-Get-S
 The easiest way to get started with the development is to use the provided web-based GraphQL IDE.  You can access it from here.
 <https://graphql-gateway.optisigns.com/graphql>
 
-You also will need API key to provide authorization to your account. You can learn how to get your API key from [here](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key).
+You also will need API key to provide authorization to your account. You can learn how to get your API key from [here](https://support.optisigns.com/hc/en-us/articles/4414563797139-Generate-Manage-OptiSigns-API-Key). API keys are not available during a free trial.
 
 #### **Query and Mutation**
 

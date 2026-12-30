@@ -1,29 +1,24 @@
 {
   "changed_files": [
-    "59043718910611-mute-a-screen-or-change-its-volume.md",
-    "59043702015891-get-a-new-pairing-code-for-your-screen.md",
-    "59043693139603-optisigns-plans-and-pricing.md",
-    "59039625496211-forgot-your-password-or-didn-t-get-the-reset-email.md",
-    "56493703696659-how-to-display-datadog-dashboards-on-optisigns.md",
-    "55447693635731-how-to-display-grafana-dashboards-on-optisigns.md",
-    "53497007807251-device-management-and-mass-provisioning.md"
+    "33940834613139-what-do-i-get-with-an-optisigns-free-plan.md",
+    "4414563863827-get-started-with-optisigns-api.md"
   ],
-  "duration_seconds": 25.84,
+  "duration_seconds": 11.42,
   "scrape": {
-    "added": 4,
-    "skipped": 45,
-    "updated": 3
+    "added": 0,
+    "skipped": 50,
+    "updated": 2
   },
-  "started_at": "2026-12-29T14:33:30+00:00",
+  "started_at": "2026-12-30T13:40:34+00:00",
   "status": "ok",
   "store_name": "fileSearchStores/optibotsupportdocs-d819qk22wtdu",
   "upload": {
     "active_documents": 55,
-    "chunks": 39,
-    "deleted_old_versions": 3,
+    "chunks": 6,
+    "deleted_old_versions": 2,
     "duplicates_removed": 0,
     "failed": 0,
-    "files": 7,
+    "files": 2,
     "stale_removed": 0
   }
 }
