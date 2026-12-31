@@ -1,24 +1,25 @@
 {
   "changed_files": [
+    "59128338772755-content-approval-with-revue.md",
     "33940834613139-what-do-i-get-with-an-optisigns-free-plan.md",
     "4414563863827-get-started-with-optisigns-api.md"
   ],
-  "duration_seconds": 11.42,
+  "duration_seconds": 12.56,
   "scrape": {
-    "added": 0,
-    "skipped": 50,
+    "added": 1,
+    "skipped": 49,
     "updated": 2
   },
-  "started_at": "2026-12-30T13:40:34+00:00",
+  "started_at": "2026-12-31T13:53:52+00:00",
   "status": "ok",
   "store_name": "fileSearchStores/optibotsupportdocs-d819qk22wtdu",
   "upload": {
-    "active_documents": 55,
-    "chunks": 6,
+    "active_documents": 56,
+    "chunks": 8,
     "deleted_old_versions": 2,
     "duplicates_removed": 0,
     "failed": 0,
-    "files": 2,
+    "files": 3,
     "stale_removed": 0
   }
 }
